@@ -1,0 +1,20 @@
+{
+  "base": [
+    [
+      "0.6",
+      "0.15"
+    ],
+    [
+      "0.05",
+      "0.45"
+    ]
+  ],
+  "second_base_scale": "0.5",
+  "radius": "0.001",
+  "interval_dps": 60,
+  "decimal_endpoint_digits": 70,
+  "dimension": 8,
+  "independent_entries": true,
+  "minimum_depth": 100000,
+  "minimum_guard_checked": 34
+}

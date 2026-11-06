@@ -1,0 +1,105 @@
+{
+  "source": "Supporting_Information.pdf, page 7, Table S1",
+  "note": "Current author PDF read directly; manuscript is not a runtime dependency.",
+  "rows": [
+    {
+      "metrics": [
+        "c_N",
+        "c_D"
+      ],
+      "values": [
+        "1.47",
+        "1.05"
+      ],
+      "relation": ">"
+    },
+    {
+      "metrics": [
+        "n",
+        "d"
+      ],
+      "values": [
+        "1.9",
+        "3.7"
+      ],
+      "relation": ">"
+    },
+    {
+      "metrics": [
+        "n",
+        "d"
+      ],
+      "values": [
+        "2.3",
+        "6.1"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "power_N",
+        "power_D"
+      ],
+      "values": [
+        "5",
+        "8"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "zeta_N",
+        "zeta_D"
+      ],
+      "values": [
+        "0.61",
+        "0.14"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "K_N",
+        "K_D"
+      ],
+      "values": [
+        "3",
+        "6"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "Kl_N",
+        "Kl_D"
+      ],
+      "values": [
+        "3",
+        "7.1"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "Cu_N",
+        "Cu_D"
+      ],
+      "values": [
+        "1.2",
+        "1.5"
+      ],
+      "relation": "<"
+    },
+    {
+      "metrics": [
+        "Cv_N",
+        "Cv_D"
+      ],
+      "values": [
+        "1",
+        "1"
+      ],
+      "relation": "<"
+    }
+  ]
+}

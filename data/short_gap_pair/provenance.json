@@ -1,0 +1,15 @@
+{
+  "schema": "short-gap-provenance-v2",
+  "computation": "genuinely regenerated",
+  "input_sha256": "33d3fbaf009494180689d7ae760c78d9879618a8f8417cb7814943dd85a5b10f",
+  "source_hashes": {
+    "dptr/short_gap_pair.py": "0fd1a6a03c1d0e33d2efafc5757dc96bf40f3b4316b071c93319bc985d4391f0",
+    "dptr/response.py": "4c1035f2d12f2a8b044c772ad2123564ed78644ab4489824c5a9f06197a2f85c",
+    "dptr/material.py": "ca1140b395ec01e150dad230fd2787d19b390396b8614063a56b6ae5f5c3d32c"
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "mpmath": "1.3.0"
+  },
+  "started_utc": "2026-11-02T03:12:56.719836+00:00"
+}

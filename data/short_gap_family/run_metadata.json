@@ -1,0 +1,53 @@
+{
+  "project": "Transport Response and Material Information",
+  "short_name": "DPTR",
+  "version": "2.0.0",
+  "task": "short-gap-family",
+  "completed_utc": "2026-11-02T03:17:48.919498+00:00",
+  "status": "completed",
+  "python": "3.13.9",
+  "mpmath": "1.3.0",
+  "seconds": 41.74573550000787,
+  "source_sha256": {
+    "dptr/__init__.py": "c064d9fa7f10eb3a3defe140d7bb39b33b3d43fe2f2126372f045b7fb01c7d86",
+    "dptr/__main__.py": "33807a4b17663f9832f0f967b4fb88af0efd7a413a13516590508da95ab44b19",
+    "dptr/algebra.py": "7df4076b4f6f170f4751e21693cd9f6d43a2f75df63219584b992bf0f8a21393",
+    "dptr/center.py": "c8fe717641652f8b63ece55e588ee24f852aa0a539c7487fd688331548905f80",
+    "dptr/figures.py": "737e4a6a7723bbae02e7a873993108c9d9407ceaa2e9323aa73fef40a17c59ef",
+    "dptr/material.py": "ca1140b395ec01e150dad230fd2787d19b390396b8614063a56b6ae5f5c3d32c",
+    "dptr/material_box.py": "472c10cc68e02b81f66dfd98d75f37bf8c10734d982265e8f38a9178fa1bf711",
+    "dptr/paths.py": "7b48ff76b87b7e5dc49ac11c1b0c209a3ccde6ba85036a8dd80ae931aaf67a5a",
+    "dptr/precision.py": "2e7ce60bcebd41242ad6cf28bbac2a40f09d43f0ff9ebd3b940ebc7777127019",
+    "dptr/response.py": "4c1035f2d12f2a8b044c772ad2123564ed78644ab4489824c5a9f06197a2f85c",
+    "dptr/runtime.py": "808dac6a8f089baa2a02171c7fe98ebcb2a12c15ae085f0c0cbbf8dff6bfb204",
+    "dptr/short_gap_family.py": "b174c428d6893a44d91a1806a5e5b7f5421d9e0e3cb3a7dbc71416a85db4a164",
+    "dptr/short_gap_pair.py": "0fd1a6a03c1d0e33d2efafc5757dc96bf40f3b4316b071c93319bc985d4391f0",
+    "dptr/validation.py": "67c6d76ddd3810c9388e9f076fe1e8de8f2cce6da54ec03c6d9fb15dada40ef7"
+  },
+  "inputs_sha256": {
+    "data/short_gap_family/input.json": "bf62accce68b1b0421ae99823ca62c1215adfd1cdb7afe03dbfba94a8c981e20"
+  },
+  "outputs_sha256": {
+    "all_pairs.csv": "2273add3a4bce49f8e4f563df8a4db0caf3c086251e21b43933b8b1d443768a5",
+    "all_subfamilies.csv": "04f0c384e0f33c957b9c6da5bacff551a4644a08f545d3670ebce631dd2238ce",
+    "extrema_candidates.json": "4fa045f15047b4bdb115c744ce93049d8927b9c73ce2ddbbda9145d731268cfd",
+    "family_summary.json": "c67df0a3cd75af8be526564152664dfbe6e7ef659159886a58daaf0b5ccbf748",
+    "input.json": "bf62accce68b1b0421ae99823ca62c1215adfd1cdb7afe03dbfba94a8c981e20",
+    "output_hashes.json": "f5adc83d88de5c5136aa584c8287aaa2797aee2dea775d9c1f5a129c9e6a853a",
+    "provenance.json": "e506f0fde5631a05098204f115fa07883c6d46d5d7d1a64b2fd7f0723589474d",
+    "responses.jsonl": "9d8611b3fe6310fc623b0adf10f4c9c87d738eaff0e0d3ec1a59f09996edf31f",
+    "summary_table.json": "a141febed6c694e000f6bae5b0c1c2faac5bd8929b6d5da3d4022cc8a804bd6a"
+  },
+  "validation": {
+    "status": "passed",
+    "base_pairs": 1891,
+    "subfamilies": 1891,
+    "nonempty": 961,
+    "empty": 930,
+    "sufficient": 931,
+    "insufficient": 30,
+    "unresolved": 0,
+    "solves_during_check": 0
+  },
+  "calculation_type": "fresh numerical or exact calculation"
+}

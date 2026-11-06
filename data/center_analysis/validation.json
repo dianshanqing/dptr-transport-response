@@ -1,0 +1,113 @@
+{
+  "weights": [
+    {
+      "w": 0,
+      "count": 1,
+      "full_combinations": true,
+      "indices": true,
+      "saved_eta_vs_recomposed": "all intersect",
+      "center_error_vs_direct_formula": "all intersect",
+      "reference_public_error": {
+        "intervals_intersect": true,
+        "old_bounds_contain_new_interval": true,
+        "reference_midpoint_rule_reproduced": true,
+        "old_display": "0",
+        "new_endpoint_certified_display": "0",
+        "common_significant_digits": 32,
+        "exact_32_digit_agreement": true,
+        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+      },
+      "source_width_budget_retained": true
+    },
+    {
+      "w": 1,
+      "count": 8,
+      "full_combinations": true,
+      "indices": true,
+      "saved_eta_vs_recomposed": "all intersect",
+      "center_error_vs_direct_formula": "all intersect",
+      "reference_public_error": {
+        "intervals_intersect": true,
+        "old_bounds_contain_new_interval": true,
+        "reference_midpoint_rule_reproduced": true,
+        "old_display": "0.000042436219829828577409881262697234",
+        "new_endpoint_certified_display": "0.000042436219829828577409881262697235",
+        "common_significant_digits": 31,
+        "exact_32_digit_agreement": false,
+        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+      },
+      "source_width_budget_retained": true
+    },
+    {
+      "w": 2,
+      "count": 28,
+      "full_combinations": true,
+      "indices": true,
+      "saved_eta_vs_recomposed": "all intersect",
+      "center_error_vs_direct_formula": "all intersect",
+      "reference_public_error": {
+        "intervals_intersect": true,
+        "old_bounds_contain_new_interval": true,
+        "reference_midpoint_rule_reproduced": true,
+        "old_display": "0.00010444415837110949415705829039198",
+        "new_endpoint_certified_display": "0.00010444415837110949415705829039197",
+        "common_significant_digits": 31,
+        "exact_32_digit_agreement": false,
+        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+      },
+      "source_width_budget_retained": true
+    },
+    {
+      "w": 3,
+      "count": 56,
+      "full_combinations": true,
+      "indices": true,
+      "saved_eta_vs_recomposed": "all intersect",
+      "center_error_vs_direct_formula": "all intersect",
+      "reference_public_error": {
+        "intervals_intersect": true,
+        "old_bounds_contain_new_interval": true,
+        "reference_midpoint_rule_reproduced": true,
+        "old_display": "0.00019390133258132259467313914829864",
+        "new_endpoint_certified_display": "0.00019390133258132259467313914829863",
+        "common_significant_digits": 31,
+        "exact_32_digit_agreement": false,
+        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+      },
+      "source_width_budget_retained": true
+    },
+    {
+      "w": 4,
+      "count": 70,
+      "full_combinations": true,
+      "indices": true,
+      "saved_eta_vs_recomposed": "all intersect",
+      "center_error_vs_direct_formula": "all intersect",
+      "reference_public_error": {
+        "intervals_intersect": true,
+        "old_bounds_contain_new_interval": true,
+        "reference_midpoint_rule_reproduced": true,
+        "old_display": "0.00031080215092586590913109173389744",
+        "new_endpoint_certified_display": "0.00031080215092586590913109173389743",
+        "common_significant_digits": 31,
+        "exact_32_digit_agreement": false,
+        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+      },
+      "source_width_budget_retained": true
+    }
+  ],
+  "total_arrangements": 163,
+  "original_response_working_dps": [
+    60
+  ],
+  "original_lnr_working_dps": [
+    60
+  ],
+  "postprocess_dps": 100,
+  "outward_bound_significant_digits": 64,
+  "display_fields_verified": 356,
+  "minimum_display_significant_digits": 32,
+  "max_saved_eta_width": "5.050599199512102609518122386047948833663048660134099245224866244563319573703117200864889618448829171522274084082937406492419540882110595703125E-57",
+  "input_uncertainty": "all saved intervals retained; no intersection used to narrow inputs; w=0 uses exact identity",
+  "increased_precision": "100-digit postprocessing does not improve the original solve enclosures"
+}

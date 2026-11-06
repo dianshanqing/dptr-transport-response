@@ -1,0 +1,55 @@
+{
+  "schema": "short-gap-pair-input-v2",
+  "L": 64,
+  "materials": [
+    [
+      [
+        "0.6007",
+        "0.1493"
+      ],
+      [
+        "0.0504",
+        "0.4494"
+      ]
+    ],
+    [
+      [
+        "0.2992",
+        "0.0756"
+      ],
+      [
+        "0.0245",
+        "0.2258"
+      ]
+    ]
+  ],
+  "profiles_one_based": {
+    "A": [
+      28,
+      37
+    ],
+    "B": [
+      32,
+      33
+    ]
+  },
+  "source": [
+    1,
+    1
+  ],
+  "left_boundary": [
+    0,
+    0
+  ],
+  "right_boundary": [
+    1,
+    1
+  ],
+  "equation": "h_i=G_i(h_(i-1)+h_(i+1))/2; p=h_1[0]",
+  "precision": {
+    "exact": "fractions.Fraction",
+    "interval_dps": 60,
+    "log_width_limit": "1e-30"
+  },
+  "scope": "fixed material point and two specified profiles; no full-box or query-order claim"
+}

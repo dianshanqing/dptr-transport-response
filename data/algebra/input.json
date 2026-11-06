@@ -1,0 +1,116 @@
+{
+  "data_id": "conditional_time_identities",
+  "simple_cases": [
+    {
+      "name": "self_loop",
+      "P": [
+        [
+          "1/2"
+        ]
+      ],
+      "d": [
+        "1/4"
+      ],
+      "h0": [
+        "1/5"
+      ]
+    },
+    {
+      "name": "directed_two_state",
+      "P": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "d": [
+        "0",
+        "1/4"
+      ],
+      "h0": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "two_state_unit_gauge",
+      "P": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0"
+        ]
+      ],
+      "d": [
+        "0",
+        "1/4"
+      ],
+      "h0": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "two_state_positive_gauge",
+      "P": [
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0"
+        ]
+      ],
+      "d": [
+        "0",
+        "1/4"
+      ],
+      "h0": [
+        "1/7",
+        "3/5"
+      ]
+    }
+  ],
+  "two_group_cases": {
+    "cells": [
+      2,
+      3,
+      4,
+      8
+    ],
+    "gauges": [
+      "one",
+      "donor",
+      "exact"
+    ],
+    "survival": [
+      "77/80",
+      "9/10"
+    ],
+    "donor_survival": [
+      "97/100",
+      "23/25"
+    ],
+    "energy": [
+      [
+        "49/50",
+        "1/50"
+      ],
+      [
+        "1/100",
+        "99/100"
+      ]
+    ],
+    "left_right_probability": "1/2",
+    "source_index_zero_based": 0
+  },
+  "scope": "Finite rational consistency checks, not an asymptotic proof or certified adjoint construction."
+}
