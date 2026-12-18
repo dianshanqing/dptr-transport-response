@@ -1,4 +1,4 @@
-"""Certified interval postprocessing for the 163 fixed-point arrangements (Table S6)."""
+"""Interval analysis of 163 arrangements at fixed material parameters."""
 from __future__ import annotations
 import csv
 import io
@@ -15,7 +15,7 @@ def _prepare(response_data=None, figure_data=None):
     response_dir = data_path("response_arrangements") if response_data is None else Path(response_data)
     figure_dir = data_path("figure_sources") if figure_data is None else Path(figure_data)
     data = read_json(response_dir / "arrangements.json")
-    with (figure_dir / "figure1b_errors.csv").open(encoding="utf-8-sig", newline="") as stream:
+    with (figure_dir / "representative_errors.csv").open(encoding="utf-8-sig", newline="") as stream:
         references = list(csv.DictReader(stream))
     summaries, details, report, _ = postprocess(data, references)
     return {SUMMARY: csv_text(summaries), DETAIL: csv_text(details)}, report
@@ -51,10 +51,10 @@ DISPLAY_DIGITS = 32
 MATERIALS = [[["0.6007", "0.1493"], ["0.0504", "0.4494"]],
              [["0.2992", "0.0756"], ["0.0245", "0.2258"]]]
 SITES = [21, 42, 63, 84, 105, 126, 147, 168]
-SUMMARY = "figure1_center_errors.csv"
-DETAIL = "figure1_center_per_arrangement.csv"
+SUMMARY = "center_errors.csv"
+DETAIL = "center_by_arrangement.csv"
 def exact_decimal(raw):
-    """Exact dyadic endpoint conversion, adapted from the existing exporters."""
+    """Convert a dyadic interval endpoint to an exact decimal."""
     sign, mantissa, exponent, bit_count = map(int, raw)
     require(sign in (0, 1) and mantissa >= 0 and bit_count >= 0, "nonfinite/invalid endpoint")
     if not mantissa:
@@ -147,33 +147,32 @@ def expect_error(action, label):
 
 
 def compare_reference(value, row, prefix):
-    """Old CSV displays are rounded enclosure midpoints, not certified digits."""
+    """Compare rounded midpoints with values certified by both endpoints."""
     lo, hi = bounds(value)
-    old_lo, old_hi = (Decimal(row[prefix + suffix]) for suffix in ("_lower", "_upper"))
-    old_display = Decimal(row[prefix + "_display"])
-    require(max(lo, old_lo) <= min(hi, old_hi), "public representative/reference interval contradiction")
+    reference_lo, reference_hi = (Decimal(row[prefix + suffix]) for suffix in ("_lower", "_upper"))
+    reference_display = Decimal(row[prefix + "_display"])
+    require(max(lo, reference_lo) <= min(hi, reference_hi), "public representative/reference interval contradiction")
     with localcontext() as ctx:
         ctx.prec = 80
-        midpoint = (old_lo + old_hi) / 2
-    require(rounded(midpoint, DISPLAY_DIGITS) == old_display,
+        midpoint = (reference_lo + reference_hi) / 2
+    require(rounded(midpoint, DISPLAY_DIGITS) == reference_display,
             "reference display does not match its documented midpoint rule")
-    new_display, digits = stable_display(lo, hi)
+    endpoint_display, digits = stable_display(lo, hi)
     require(digits == DISPLAY_DIGITS, "new public error lacks 32 certified display digits")
     common_digits = next((n for n in range(DISPLAY_DIGITS, 0, -1)
-                          if rounded(lo, n) == rounded(hi, n) == rounded(old_display, n)), 0)
+                          if rounded(lo, n) == rounded(hi, n) == rounded(reference_display, n)), 0)
     require(common_digits > 0, "no supported reference display agreement")
-    return {"intervals_intersect": True, "old_bounds_contain_new_interval": old_lo <= lo <= hi <= old_hi,
-            "reference_midpoint_rule_reproduced": True, "old_display": str(old_display),
-            "new_endpoint_certified_display": new_display, "common_significant_digits": common_digits,
-            "exact_32_digit_agreement": Decimal(new_display) == old_display,
-            "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"}
+    return {"intervals_intersect": True, "reference_bounds_contain_interval": reference_lo <= lo <= hi <= reference_hi,
+            "reference_midpoint_rule_reproduced": True, "reference_display": str(reference_display),
+            "endpoint_certified_display": endpoint_display, "common_significant_digits": common_digits,
+            "exact_32_digit_agreement": Decimal(endpoint_display) == reference_display,
+            "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"}
 
 
 def self_test():
     """Small arithmetic/coverage edge cases; no model solves or file writes."""
     ctx = MPIntervalContext()
     ctx.dps = 100
-    require("extremum" in globals(), "interval postprocessing is not implemented")
     half = abs(ctx.expm1(-ctx.ln(ctx.mpf(2))))
     require(contains(half, ctx.mpf("0.5")), "actual-response denominator/sign")
     intervals = [ctx.mpf([1, 2]), ctx.mpf([3, 4])]
@@ -213,7 +212,7 @@ def self_test():
 
 def select_config(data, references):
     require(data["materials_exact_decimal"] == MATERIALS, "exact decimal material pair mismatch")
-    require(data["response_definition"] == "h=(I-P)^(-1)b; p=h at zero-based layer 0, group 0",
+    require(data["response_definition"] == "h*=(I-P)^(-1)d; d is the one-step detection vector. p is the entry of h* at zero-based layer 0, group 0.",
             "saved response/source definition mismatch")
     require(data["eta_definition"] == "ln(p_x)-ln(p_0)-w ln(r)", "eta definition mismatch")
     matches = [c for c in data["configs"] if tuple(c[key] for key in ("L", "g", "M", "k")) == (192, 20, 8, 4)]
@@ -266,8 +265,8 @@ def postprocess(data, references):
     common.update(materials_exact_decimal=json_cell(MATERIALS),
                   candidate_sites_zero_based=json_cell(SITES),
                   candidate_sites_one_based=json_cell([v + 1 for v in SITES]),
-                  scope="complete enumeration at one exact material point; not whole-box extrema",
-                  relative_error_denominator="actual response p_x; dimensionless, not percent",
+                  scope="All 163 profiles at one fixed material pair",
+                  relative_error_denominator="actual response p_x (dimensionless ratio)",
                   source_layer_one_based=1, source_group_one_based=1,
                   left_boundary="(0,0)", right_detector_boundary="(1,1)")
     summaries, details, checks, values = [], [], [], {}

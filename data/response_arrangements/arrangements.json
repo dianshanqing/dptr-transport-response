@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "purpose": "Fixed-material response enclosures for Fig. 1 and Table S5",
+  "purpose": "Response enclosures by weight for fixed materials",
   "materials_exact_decimal": [
     [
       [
@@ -23,12 +23,12 @@
       ]
     ]
   ],
-  "material_scope": "one exact public noncommuting pair; not a box sweep",
-  "response_definition": "h=(I-P)^(-1)b; p=h at zero-based layer 0, group 0",
+  "material_scope": "One fixed pair of noncommuting material matrices with exact decimal entries.",
+  "response_definition": "h*=(I-P)^(-1)d; d is the one-step detection vector. p is the entry of h* at zero-based layer 0, group 0.",
   "eta_definition": "ln(p_x)-ln(p_0)-w ln(r)",
-  "envelope_provenance": "Supplementary Note 1.7 and finite-layout sufficient conditions",
+  "envelope_provenance": "Uniform spectral bounds and finite-layout gap criteria",
   "interval_output": "Exact decimal and native binary endpoints; midpoint is display only",
-  "sampling_policy": "enumerate below limit; otherwise near-left, near-right, evenly-spaced, seeded random",
+  "sampling_policy": "Enumerate up to and including the limit. Larger classes use boundary, evenly spaced and seeded random selections.",
   "generation_configs": [
     {
       "L": 96,
@@ -912,7 +912,7 @@
           ]
         ],
         "working_dps": 60,
-        "material_scope": "exact decimal public point pair"
+        "material_scope": "fixed material pair with exact decimal entries"
       },
       "weights": [
         {
@@ -1219,7 +1219,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "0",
@@ -1579,7 +1579,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "44221763672411306428362130045347297683398531461982302676073482171790812281339414553893281955289989554139287513769021804502178640029517440060219159646972913145501760112665579072199761867523193359375e-203",
@@ -1701,7 +1701,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "48744232284704366652223112079981620709604254340694902275503520452448348295564707218910820285895019541935170723027154366219814122397558223791736580981863967421130467982948175631463527679443359375e-203",
@@ -1823,7 +1823,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "53799423350178660284886423917529759913925548231208334932744889267106783688785845609651970762870897214267760234018396605134361101439612595598868679896108202509452667072764597833156585693359375e-203",
@@ -1945,7 +1945,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "63746564515597314533432786031702322791545691354504599963888851594055248467592847061499805368569706519950670827754137163846563718958934578649602750526591277147048231199732981622219085693359375e-203",
@@ -2067,7 +2067,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "57778437033732531059239065625099679572099634737209649837850475807160418938400772963808946629305236985997494931355674543570320812264294786529555090709236141177651546740889898501336574554443359375e-203",
@@ -2189,7 +2189,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "52417747074466178878671418820817624750093616423194964694040940601042284596563619272045141076757428429661355383440804769018030824469574018272455969042972006265157514093289137235842645168304443359375e-203",
@@ -2551,7 +2551,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4346194903601134533738534972111619308406149027143822801638646492787420518074122548291721243721800499531170185273467610856702943012671186399659299264797390587033998343713392387144267559051513671875e-202",
@@ -2675,7 +2675,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4422092610368932472347245836756993093502156763776039893583033969236603330886966341066384946970748130857149692885060994681200301181083882338712699035002356810764023720139448414556682109832763671875e-202",
@@ -2799,7 +2799,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4422182643644896570183271988769254300795463721461326007949317796442167065783053334599529589623200560626710424907770665219308446173875562486036243192469535716326856089608554611913859844207763671875e-202",
@@ -2923,7 +2923,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4427954210836203981569242893309824514650687550000964754060238088069014055259414758810490657781760775894275359160246756888767619310412297233030207801418825890038544201843251357786357402801513671875e-202",
@@ -3047,7 +3047,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "9663951074687630063196749411933472546376006660174494701774105143882855306434666050278560142811162486238885518191965740372048795403488660794320282074120159569730059700987112591974437236785888671875e-202",
@@ -3171,7 +3171,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-76498384978036711002491385020037495171779655750143045090416147465300736667207170816028960338553174332632954476940447258424636317887786602083442077311165215036670161907750298269093036651611328125e-202",
@@ -3295,7 +3295,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4791085355111739169374860814062626975497105109294056946036704112388198084951417025221820727385489245099987288512824762771946493579079746748341905109263953732590124445778201334178447723388671875e-202",
@@ -3419,7 +3419,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "10652168045393573392418399921540901883825807656024370887187902939140314389320819137927162464412295270694926188929167767049294002651035464652970589338981492744107271164466510526835918426513671875e-202",
@@ -3543,7 +3543,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5246649130566918052651834956735237371646724292623010329020063965087454056600181597725251233683078335927748084610720645427375715791233995886519005011802935060927222110649381647817790508270263671875e-202",
@@ -3667,7 +3667,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-81367008516626031174810304531126565330467933116108456992964637305797825525119971416690572072236006178590889319378181060219302236965783945554017463490143087512240782643857528455555438995361328125e-202",
@@ -3791,7 +3791,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5693511233513465092493380964274738936781575615152975458221022682345678099008696461739765684689066078341419063180487770784026247295522166947162336534077158034516941143010626547038555145263671875e-202",
@@ -3915,7 +3915,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5241779989254011195216239677353027446635295414105520848437700321270854132478554351327397898904908042940042568916588673179377903654308874976124721298197345169256333718976748059503734111785888671875e-202",
@@ -4039,7 +4039,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-75593862968288502421661969679407998380083863430211735622373716369952922337172606898166293407273136671638639657901245533953093625464445438030025802600181568380310892507623066194355487823486328125e-202",
@@ -4163,7 +4163,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5241692052108321389096394731718135220547095767092895846289406102183677409744385229093287553643217493110006083915811845098406502000346875396318376012021428116127719221140068839304149150848388671875e-202",
@@ -4287,7 +4287,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5166793573348459614308328511148411878527582543741898406932386986995422379537296095228571805927690914167845996289569210976148592049192223617112861158985853519964859259516742895357310771942138671875e-202",
@@ -4651,7 +4651,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "42647233968615332584118014911338625120923703702835207731348690089888477807496523643382366353807692274790424304593701871372271170621731273481112801632838507810696615507595197414048016071319580078125e-203",
@@ -4777,7 +4777,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "43461114569355117595898172911494824616679551490101810050676235427593529929461794886477020299954579965835252073017810212894890665436060609434267866566677898827741888254649893497116863727569580078125e-203",
@@ -4903,7 +4903,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "43519726482981404101079567677382698132792435198757131391850308714442065934037885750961038162980202068645681079909259863233655991210254782188500508520481138870217296954479024861939251422882080078125e-203",
@@ -5029,7 +5029,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "95879696109394509741936081342179404355375919556195403421424089928256247623512874782745810745034001807869935760084285395441921527705008499661101318112973426917300390215359584544785320758819580078125e-203",
@@ -5155,7 +5155,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "43407201131177072350349794520414665526117549176706482458406718895571990505121290952180671205340487608657858969019797787718672325451790908854255704147514474851299315361075059627182781696319580078125e-203",
@@ -5281,7 +5281,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "44277807415401936600665260654921356602308646574947860545503163920688993459196550319705576037821807868689540600493737426467594089440645732440208614436757375738829001221574799274094402790069580078125e-203",
@@ -5407,7 +5407,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "96638672196804774741668491623672579861764874690908970841944475755503288508782764135389942205260011018799977303234679754682723144413154053953027294766541768940293355427684218739159405231475830078125e-203",
@@ -5533,7 +5533,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "43465824059002392475493749418953822128170256137112242300937635320946185340391811457988067175283962445620446612447449466876627351976679558235323766337440090819221882867395834182389080524444580078125e-203",
@@ -5659,7 +5659,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "96638683210966352240176055416045156454596337817178910671297428739125187625629429990918228168672257847158876188393049891359803263791369560372509497349371413062180113939803050016053020954132080078125e-203",
@@ -5785,7 +5785,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "95889699404811591672401329855492940728685720645064960362616004390409585553309806726580336107895725992374842459478025083437078031137619631928447174296800095856518897363685027812607586383819580078125e-203",
@@ -5911,7 +5911,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1579701094425291651531015216283009461592736255413367490101848956447973896882209868828493005880054055222566923305048862269459900064116674327534820422891978335122598053885667468421161174774169921875e-203",
@@ -6037,7 +6037,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-708103631808709358887015243545259749570094075879182990854349950036828999919353143546028062259109763479977190128183105355196859382568979023919730721839979441234458334974988247267901897430419921875e-203",
@@ -6163,7 +6163,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "51652762242138657551265435550829694150018108700369699705621370343339574455159485844364598858933312292848428185374841921733816744719700378254359973651002016677147299361649857019074261188507080078125e-203",
@@ -6289,7 +6289,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-708092617636409950734654319655982076570933967895663565786112704797822747809386760012587813715913496498132816208440596686863825461344122130765034538502663945258586153386204387061297893524169921875e-203",
@@ -6415,7 +6415,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "52464767626872078582856218187211201774366182697924715004507153887022588100553685304409831280709011608557758397437237866068164309859741826755190531246891253065733895510902584646828472614288330078125e-203",
@@ -6541,7 +6541,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "51716678975707062235193326334562507151110717097002728757453359294170191462672128110639727880804145822512100071506661781274570909434724325702282973770223498295728337126320184324868023395538330078125e-203",
@@ -6667,7 +6667,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1570665820166654002193052178360254023048431721328072994941655465916305802235091846691119451006680224344887244534250589818195904947655012771206249579784039287211339086525185848586261272430419921875e-203",
@@ -6793,7 +6793,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "51603185602733539378483639881926791147640266084530086566889827191412363685805060159098346707680155512897577378316796194839890797052179175340172592559667111462851085690317631815560162067413330078125e-203",
@@ -6919,7 +6919,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "51667091322167100981004417720457431943857526310896038683807795957851564782721315326241201184903035293115481088321019473865142112403105500964880554460822406799558326184751422260887920856475830078125e-203",
@@ -7045,7 +7045,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "50853232864220809179999239947994612754132359243831213575524583250432820250128075298674185288754889496493560666914347010402734805402822067288936842181120670698668551068521992419846355915069580078125e-203",
@@ -7940,7 +7940,7 @@
           ]
         ],
         "working_dps": 60,
-        "material_scope": "exact decimal public point pair"
+        "material_scope": "fixed material pair with exact decimal entries"
       },
       "weights": [
         {
@@ -8247,7 +8247,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "0",
@@ -8607,7 +8607,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669121571218026271820084372084996330088573860023157930434473730049402648263494060607452593473555855122701004438621659622888616682802077590414790595621324052755252154156551114283502101898193359375e-203",
@@ -8729,7 +8729,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "11159930233988317562220930297019761059954000207179934227104659195808189013873425592616816806416878285032244799802093311771112299658885210446598876070888051170726384953013621270656585693359375e-203",
@@ -8851,7 +8851,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "186130664095196069913856801493695104019085307610475423146877688442545681177127268232992250763381298480771807968445497813184722203900998840916751995988587253805235377512872219085693359375e-203",
@@ -8973,7 +8973,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "3104551393619246980357544792491090729167578326424155286336055453120171058239165469599394396124485554934733241896978071916640480595048220773500557978508140877238474786281585693359375e-203",
@@ -9095,7 +9095,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "10491843205710006760922073416921665555962391745997913414215966377293574943318845246234017831151119201635368112110120299754882769348437323935450959933035619542351923882961273193359375e-203",
@@ -9217,7 +9217,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "629061637700654242409404238697928079052942561221446122522446451860342968255456653616769379865917960930152998663586259483487783305550815381176703831866969807151690474711358547210693359375e-203",
@@ -9339,7 +9339,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "37716966324401001713789591440533237873939689162464597200831538778642313803440311064201512761349415745460438185002273571025296522368725772130339254722096453686930317417136393487453460693359375e-203",
@@ -9461,7 +9461,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261415173608797499083914649870193771909916906997207876465597582791160937611914875967590430095248262917703396452101501963905372585613599770573870503817342191010819618668392649851739406585693359375e-203",
@@ -9823,7 +9823,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "65681882719028761145348077485067953329312886406774843962002554838790403031919844233819567220813837313653902837229133746553867189690087756814346215477012740080464681113880942575633525848388671875e-202",
@@ -9947,7 +9947,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "66912136602696596257527016016798707854601468069050174273015440650654620169302217934604413876313794859298959743978003561949351552221227537336187681933879871365444813591238926164805889129638671875e-202",
@@ -10071,7 +10071,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "66912157121460399716709479222603437868646245593236921547721462085506984517664914936423015606418327290712692199452364765489096325584082067045167876233563268584259020599347422830760478973388671875e-202",
@@ -10195,7 +10195,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "66912157121803670653317432671569691684908935940355740918815797991829500294073951131429561053127247682361292442036345332028751954341643048622302837187786166139868981872496078722178936004638671875e-202",
@@ -10319,7 +10319,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "66912157184708790951978577104803239233725752325397461762104235037917877962704900190209265542090391242076581150475798211785181097395990833877191397984179714597541277498748968355357646942138671875e-202",
@@ -10443,7 +10443,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "66915928818435067282179814578445736516313884940419603290642801067337843340531590084554820945261003803110067993311749699085726137707412650427578441824044523655867777733874390833079814910888671875e-202",
@@ -10567,7 +10567,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "293053674482682377090399902195492513502648785369337841862830893851505736783657916625674905902393041799008943533206101387421586104064199721774092487482327000491988400199261377565562725067138671875e-202",
@@ -10691,7 +10691,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1230394094864909651324810095080190050555940413417081617143798862585478614521329500260986089209984913942097941948296848916739263460841089576454478597450532817436652521791984327137470245361328125e-202",
@@ -10815,7 +10815,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "1095453308019468909449597701483206280617880537820760103605064935431946240491606362317411805327378337800832594355749766538643056358681782818499940673588610717814617601106874644756317138671875e-202",
@@ -10939,7 +10939,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "1115992681876795512291410987619956992759697024231497852230977328251442895590818377004964148913354339660415537525008980714532803423211140195709102878977858619435892251203767955303192138671875e-202",
@@ -11063,7 +11063,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "1116055929556888254675335560701772251302109965406700529664562188490073033874952080044007860288999007384067832085535913296298501206642295922374168398553961889518859607051126658916473388671875e-202",
@@ -11187,7 +11187,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "4887689655838931832307444907441692040189692343017737777001529044348111580561840510358336895535492131305656296463715734211826493273205639994195769132238893472930385541985742747783660888671875e-202",
@@ -11311,7 +11311,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "226142633353903148740147685491218778227675625463997189474726704199239402310840813760448613986795973978225698781000159652437400627522764331314995157122776751890125268573683570139110088348388671875e-202",
@@ -11435,7 +11435,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1231510089884590652366361603018844049384779266365899655429356140437228675997920100590392402545889840038435898362991109095585680190097329190922013293402366429507566181200672872364521026611328125e-202",
@@ -11559,7 +11559,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-20521101607524274406883756951598453311261183142135775535366556886522838468590012092290791114779343481557484563221838704471594143531273870600660264203185523257388922502286732196807861328125e-202",
@@ -11683,7 +11683,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "81176658958465165356390422974550059887497087729461307022412884394925742301837983795915775903278185233612616294663467334985254977767798606412791122266536802953851292841136455535888671875e-202",
@@ -11807,7 +11807,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "3771715245500796124036995436374383390271869527839088966552289395577765079175661384540612778387436074985217229913465407313747824787745531747318943299566995630556220930884592235088348388671875e-202",
@@ -11931,7 +11931,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "226141517379492816317815809677445285616702715944848231272272940097715202064998929391797245486716898433125768814387969459130064861473348963486384452793958969862853081167486379854381084442138671875e-202",
@@ -12055,7 +12055,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1231510108496641175816863988112779887904340209268475132242365895498211549459057265259641219350072130084925032177761335881849066463086739699635159607277352933341063589978148229420185089111328125e-202",
@@ -12179,7 +12179,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-20476809248891588136475705987277039871154838346461664918593623000167294967698914734683854208375496507283009192909317270422819882033355391838939691014076505126695337821729481220245361328125e-202",
@@ -12303,7 +12303,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "3771696290179336067923478907560928935379772884263180897521971438450361065457125142056096413200396265692797725004537338723350542786854138371382892907894557321668571603368036448955535888671875e-202",
@@ -12427,7 +12427,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "226141517360880054651840935252462988593651727614242650348165646138804464957058255083073498633252293602562192766446373678827321568872336958478052645131711577419775238695365260355174541473388671875e-202",
@@ -12551,7 +12551,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1231510045590675317747463477019189657983613862536787812980165095579873564765296888878277605661289445706540740300601852747586734429729417052195687766230798587674399868774344213306903839111328125e-202",
@@ -12675,7 +12675,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "3751156917878711397608249606023060404289919384097937821650156587537131451878284612676387548758378595365713074904341946015736293651227191435900827870368601235639971491764299571514129638671875e-202",
@@ -12799,7 +12799,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "226141517360538340417141537793912158777773707670311736785360599936476687754360851694219212480993409643617967714522644712335901873100901202865634581908277182804578586683419416658580303192138671875e-202",
@@ -12923,7 +12923,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1227738342211445015819632238724721019158900510914096493349761326984843408163395479437778486414010386206486674660565918625581476286710571369524096286868393435032231764125754125416278839111328125e-202",
@@ -13047,7 +13047,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "226141496890818140907719439780129646986230739965096866260120705002911692698525417612551287566323724493874224706842508851772430758875680943075961379306010150258554602942240308038890361785888671875e-202",
@@ -13171,7 +13171,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "224914183539281822538713196805054535524711920513318952499232959009890238236772124227702312743829000402591319778573072303805529759384251737653611004990011727755483406099301646463572978973388671875e-202",
@@ -13535,7 +13535,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "644503498903376966658282018922585737036696232414323304546699949873195859755306304899601002600663667069632099478583798028039348261802209217769595504834404149641091663625047658570110797882080078125e-203",
@@ -13661,7 +13661,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656818621789340997771695191756384759674174877359408501608018029781212513671896600524950351000801359109447298141514174886246515279580900572496411246616846053847371678102717851288616657257080078125e-203",
@@ -13787,7 +13787,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656818827186872327832571162586142907357553485428534419342652501397521907614344189789446812650057057961031715596358151167352738476122780729134339972066195141586764094654427026398479938507080078125e-203",
@@ -13913,7 +13913,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656818827819349192017410252195829882128081100657479456371564340573057683318689261609758528415727603899166320670916362836245336859696687241340557578153061708825521947119341348297894001007080078125e-203",
@@ -14039,7 +14039,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656856544156612012454241610772742835142951609329437061531237937703052087244632236007296906134527008449773565158890751354345099097610688894370773804217669873672935665354088996537029743194580078125e-203",
@@ -14165,7 +14165,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2918234000799085110537395408832276905797116804871051411915792456750692083940037868240430454122106368556909092109534706761175636224478824013886112336720849054494397734060839866288006305694580078125e-203",
@@ -14291,7 +14291,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656806264938196571903091724140789133681081044481477081996596874241187060669163446876023634824488926441980539841140393738568281947117843835227621100716324971380277730759189580567181110382080078125e-203",
@@ -14417,7 +14417,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669121160629819159978859723747653414772833680075489955343130584413973926024368496455833201278992681731279324099137516790571149940704588326040390008933003880564616139281497453339397907257080078125e-203",
@@ -14543,7 +14543,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669121366652601888063670688738004538490737303556692165118189186678435754829044740537018841370361564771930819213841507702814822548116209445644901727980849610866176391255066846497356891632080078125e-203",
@@ -14669,7 +14669,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669159082993290306441314442611779927739581933598708200926596257696353025107219813772206207679047954353834130161113723820813940365777618159141772396388794970356617142215327476151287555694580078125e-203",
@@ -14795,7 +14795,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2930536539635763461658232187028289743207674437961973916220462455971675238292737641293887027936721785582418543896058770147132085801030987311798035225448547276549948747970120166428387165069580078125e-203",
@@ -14921,7 +14921,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656806470129634417599062227638933929988460040287066035937905838628536010259905960529845364089713398032127763756106924182440071195223747850007358803383597685432437884855971788056194782257080078125e-203",
@@ -15047,7 +15047,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669121366446508403698764753141964180060050233254866498313333703612944448398800656412536358418700476951960728133347604815857440525163230765875348832218941393101818704280958627350628376007080078125e-203",
@@ -15173,7 +15173,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669159288177502685976380390171415537284419473729365074264014567487899720544128334816262852124916008735008443996934395342426184308986547858121875534422842886350668578643308137543499469757080078125e-203",
@@ -15299,7 +15299,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2930536744823401439134110525503390517066514943427589674427989100130781224055283505754742264015289046360309777624748308637438114235411653974709093221248071454987371708966747974045574665069580078125e-203",
@@ -15425,7 +15425,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656806470762119461511438926858584200952164725525718648252040031326336732417003891692492566752193747499563212899677749143757507954233533714403126196220675421522106063321189139969646930694580078125e-203",
@@ -15551,7 +15551,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "669159082787205001803944681608282132233074906148581194695346995001910141365106479597383799395630132164618762266256330328243057434002489630612414737317297959429129861064211581833660602569580078125e-203",
@@ -15677,7 +15677,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2930536744823409618861383994647764192541737216884657868616573747935371018685453337530435688325564702251779241756237985632065391004654498890814710636312204368458811387654350255616009235382080078125e-203",
@@ -15803,7 +15803,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "656844187795911821660935188654666848134083257644438767724996368456679025901524985132915018418534246109643543612540209392703490902585251729184660480383964493988901978127614711411297321319580078125e-203",
@@ -15929,7 +15929,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2930536540126207680896325926439631233489964545696827953655338660829271350031375781123305213125874129868085292247925516289137086529528066730033140700775154581514403417941139196045696735382080078125e-203",
@@ -16055,7 +16055,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2918263406610844497207216324243268797160675919201188405929998521729131991343026366458196841385326555561859347828514989644670009604368475299707738752932298549602752046894238446839153766632080078125e-203",
@@ -16181,7 +16181,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-24619269463760899208024836141223985424638605625029161326079731040311679547688684314177908540730840647234877679415489366310281884689822797359249176272241559082498696398033644072711467742919921875e-203",
@@ -16307,7 +16307,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12304146349589024626855156819576959590111392528777021181250720228878142024490742157093519016937232874417575496821840264410281645710636701960714488982592644539248993851288105361163616180419921875e-203",
@@ -16433,7 +16433,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12303940323013234288412550762303882717116457964087421596566286591426031280416902277799047743140080615161825038878962218058100820296769402534264827689977454816538937620862270705401897430419921875e-203",
@@ -16559,7 +16559,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12266223982324752648258958552783878115012227810722210851897802191297678521505188195372742758078421004811435606935279870282231432709577143591844285128752804758800465378953958861529827117919921875e-203",
@@ -16685,7 +16685,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249111232660148402569713908317150925026057960291816748266539467240246666591002820222613278747908430210911454974006131057748282312379979990390652674233620995913884854644493316300213336944580078125e-203",
@@ -16811,7 +16811,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12304146555682510396134680283319750629012450060048426609974147209542827516224325481441587118093856475222648676601751444103057129007519844881711610477012346087644090175672317855060100555419921875e-203",
@@ -16937,7 +16937,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "10749764984537957199486302266960970234550567202094560193730981828406836296013535475233129243336021507185341097628717500307483580723675412927968522117279370764464374587987549602985382080078125e-203",
@@ -17063,7 +17063,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "48671495978883497324953876751105416463037024578291911602153256512809817032372572654549926279640195528785408579500737487515242833214707517987305415122119278681367404715274460613727569580078125e-203",
@@ -17189,7 +17189,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261426128141877636656110211662021133479331864852116498508421150131884318311237093736702500109259079968107421857623443228339004438180105968489951331925583329074402882952199433930218219757080078125e-203",
@@ -17315,7 +17315,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12303940529098540330177464128626277673993522245438984493093794892788213256451745536870981332305003137791640825980408687674072246085772526829498755399669267240891912251754547469317913055419921875e-203",
@@ -17441,7 +17441,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "48671495987063224838128956816529709649290336213727623524752200766713730746473089719919395364406674407303141701246507883828977074288183774983554432638950537626243431077455170452594757080078125e-203",
@@ -17567,7 +17567,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261426333532191680283332564449593638299084786589334735388826007325245207512634663064992039072555432332962590567170659282221498361009831241389116855019483960653747800506607745774090290069580078125e-203",
@@ -17693,7 +17693,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12266223491880518977358969083533351106815921585761351743757282340588980476052047061030476777920545433007135495538754766830244671494174301045777766120434097707470044724686886183917522430419921875e-203",
@@ -17819,7 +17819,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261426128838415340259086891154856021911693475900154937558952812511046321383197912051735619592753832829303920979192387848847246429140681795658845237875192620002895438346968148835003376007080078125e-203",
@@ -17945,7 +17945,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249152995323052213703741235315536009801915006224042100303901885595455677829188834051733215404569014434152831659943034615236795646277925906032736342473579878309397628299848292954266071319580078125e-203",
@@ -18071,7 +18071,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-24630429413951023631517149332787940083243779847176446474142501776515471929049669651405033699797373482808447880796951934963752128744428087232462262743423568600587003629698301665484905242919921875e-203",
@@ -18197,7 +18197,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12315305670734688772754898952375769354890150882107391524344631002472274127787771187196384712419390572588098442049538260889685354999183487299579824156866951490041373062922502867877483367919921875e-203",
@@ -18323,7 +18323,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12277383935947280978997789870589918175295049201032464466095053159457489831117418408195530293961989315658992185503847075972069914499939136595608883659766323581674640763594652526080608367919921875e-203",
@@ -18449,7 +18449,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249100072709951535442297306250351153898482654659345394925246237963510114894378646742063806234293306881103626847154225349667103706988304834587144791943039319470631909325675223954021930694580078125e-203",
@@ -18575,7 +18575,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12315305670726509045240712532668842697206777832834102899848067094371448925485672545827796553815988525593066357569928730390851453109045122152691776443752917635787724748297478072345256805419921875e-203",
@@ -18701,7 +18701,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "37306358152156763406522060075050895489344710198764690330257210512248132672111716277116269478312562077728379719014139099262987810463968261663309674528062054310595385686610825359821319580078125e-203",
@@ -18827,7 +18827,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261414968394356837084410788097811114594270619831744105074402446965515286915673638592804826000284435332508707365248185096624499822988377204424322680666984038133637824330435250885784626007080078125e-203",
@@ -18953,7 +18953,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12277383239409561538818700615243109936596185052148157298195405187684086227472414124039942325192313225418624054161145279221050696698336877588824150145971163261560121782167698256671428680419921875e-203",
@@ -19079,7 +19079,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261414969090886360960136997958816425798345867557207266593672179995174217594151271196081710847692266741035626912111512699754148824819536528540724105326123645476332768566862796433269977569580078125e-203",
@@ -19205,7 +19205,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249141835578948832345603737416359470205796791863101303521137061509778431673176818837369030256276115557362587889636632287136099729692577248246201621791865062072179881624833797104656696319580078125e-203",
@@ -19331,7 +19331,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-24630428971019257562505887744669780626535304801059003531092909456433945471117024695843531776603264807543420623467975027945598533786084446599892523014382721135984155580445076338946819305419921875e-203",
@@ -19457,7 +19457,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12277589519591305248430569394379693216813000690358235074795589644055630306616353207855357813863037244944326440851117741879440970370165660106702129581476672093298674326433683745563030242919921875e-203",
@@ -19583,7 +19583,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249100072520406437326205333299123570737470559816266093179753512445520142772175877812368006256771493515408284003137171670585947010229807792654134695361470459851194192424372886307537555694580078125e-203",
@@ -19709,7 +19709,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-12277588823061765535764231505980746961615100717587455882486817218989488354066363023171470559785990865383994279629412102889405561751340271904424330365909572015947759382470394484698772430419921875e-203",
@@ -19835,7 +19835,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2261414763511027219216823103671006391537281547701344134013601672891951792559105148478132265931168860076943982049183821230477199366650476838470787539794285177230381833624051068909466266632080078125e-203",
@@ -19961,7 +19961,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249141835389395554502261718546337231643514187571348226770742871441594154028269434023953861684493869171013124897407795918958327509786381974750597367181917558831560910448388312943279743194580078125e-203",
@@ -20087,7 +20087,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-24592711937217195657229110401613166167610343234521135725124295611801222362110795161704075279527590856788059859170873371187879147386991124025069434231335722962352718923284555785357952117919921875e-203",
@@ -20213,7 +20213,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249099867819421075600492254505681650984184359011954943556751793322543196272308223974383842636065874632263329492061539115674500251159537708340121824082094743879611797865436528809368610382080078125e-203",
@@ -20339,7 +20339,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2249141629991880668900824008618612235906693246408971529399024929264062193629674327367390321142980229163075728422433314803855156515070485423286579658466136262540135959397957776673138141632080078125e-203",
@@ -20465,7 +20465,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2236826507648961811737302142102938517728995214355143846076589758253591186616176445629603214523147535815770849145845404854629854494907801824299972561657071264129559295952276443131268024444580078125e-203",
@@ -20831,7 +20831,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6321881703840654876351184511629895674761180775123920392677512329402139206109626161825317176238221260663735379706917998361964696972373288663670374401873895686687632178291096352040767669677734375e-201",
@@ -20959,7 +20959,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445032935024369685004607518834667486421819780069494434542781449386358133169989323301373199740169157975531149232773097639532020540016067743727066680406966037164551153182401321828365325927734375e-201",
@@ -21087,7 +21087,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445034995290128288819493381424489374692279233533506955608895349934390999490073193611265650908752204102257092310497915472628877793991059410183018505194861569318476313128485344350337982177734375e-201",
@@ -21215,7 +21215,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445412158697013105232711418362879744705666536526086679016212574297414304506683019657611625825354915186133355223114451039797015264326558570209408844157127072005408763288869522511959075927734375e-201",
@@ -21343,7 +21343,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29059186725121744657412440281902137005738914917088165102390727508805932647417722635140422188118314817612310857722558468177605591565234805060185052115787583681960626336149289272725582122802734375e-201",
@@ -21471,7 +21471,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445035207005782226422518129517371690384107307020095738396495175415414593187008403237461711011191876479928931310088834471048501962200938859762999904082746149835969617925002239644527435302734375e-201",
@@ -21599,7 +21599,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568184170212453410386319511132898043284453108422548278957423089173094786522717774636331567271128932226681184846899380561967996641335174381094987199384248321987200824878527782857418060302734375e-201",
@@ -21727,7 +21727,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568563387522396865799256301718052528701455377253686633692780552046731396665909084129830091477389660313731815713396291345303481966847520991138316575111942563491851387880160473287105560302734375e-201",
@@ -21855,7 +21855,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182337953981384397387109074410661990963584718435907999235924888621015493544829222168007423457822805719913107526883008139250951227807479899967892954574209818385810422114445827901363372802734375e-201",
@@ -21983,7 +21983,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445037267309550195461025533791494842343956761976228394473945909231826520796060367959509155610072693357952921845073604131599255588236305396957693384144515158507005025967373512685298919677734375e-201",
@@ -22111,7 +22111,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568563387560406231022863579487674573396290012464744126294817142857088961945380650003443794723492193384398364011577626687877678661756649890152091525777865166357827320098294876515865325927734375e-201",
@@ -22239,7 +22239,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182340007922452401607808129255354840923685848195561483594668574466258803298562368789404201830994505589242638936348782672154830218798034828155419845622207952740012615322484634816646575927734375e-201",
@@ -22367,7 +22367,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445414437681731041575045102723737307416330774809584472533597641375681515466536235402350115360576782202602599877742061644126319373548442469134804412903526349420957330949022434651851654052734375e-201",
@@ -22495,7 +22495,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182337960984689633939503899947540243229194645670141344850731956609118195897507858437217762127360097939660974767031663956900544346811350549492045610192568483309827342964126728475093841552734375e-201",
@@ -22623,7 +22623,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29059606625831058368396597716388795660300828795188423198229580995940464930852589065180647031096392477805277487535888120802871881698267167563801927237013798810405518224797560833394527435302734375e-201",
@@ -22751,7 +22751,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6444909364230913847510239796513733862384347643751187321977388173554504218545524033255463045606172065850276876964448468286749484520585828553077616269776327351248568220398738048970699310302734375e-201",
@@ -22879,7 +22879,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568060601663077896528322102501105794133403231309244123406754907212104483658867884987553524380417174336177621328527236764985063729219754308202272236375494907090200058519258163869380950927734375e-201",
@@ -23007,7 +23007,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568439819010951974477575308160718734378923752148659723096854351437002950396826155761445296399022940231029086058841300743008354318491325079915160882796341945688567420802428387105464935302734375e-201",
@@ -23135,7 +23135,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182214385469940138690526464210038660790293174296489803589554281985347447767184884869345569516702893111666376329300249992115986354333746722972486330508444518638810905031277798116207122802734375e-201",
@@ -23263,7 +23263,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568060601701087261751948490842067290788539567539026896080261443926595615284900408301298986425315973270928716555522899759050950282889287554760319822236801223791502479798509739339351654052734375e-201",
@@ -23391,7 +23391,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6691586721989873919850102951609822038900210353091367603962215662588985973271334408906887412028189964664138041170717231393201192200057485848052832113123065960191837575621320866048336029052734375e-201",
@@ -23519,7 +23519,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29305363342351920723060145806827091833573352509757271177838000794895714229779573109933758433578757755343846522897765800657809625236536195482056152230069222264230432983822538517415523529052734375e-201",
@@ -23647,7 +23647,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568439826014257369402003150745414186464125526845791478105299760055774609387871159165092474823844041261737147661873267890071340561754641310971148865697176455480388312935247085988521575927734375e-201",
@@ -23775,7 +23775,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29305363349317216594391560331325918725492804113671441460094228393180950022589675229279688105061740970124148340340919456235739945537536995533990459559029427560883362957611097954213619232177734375e-201",
@@ -23903,7 +23903,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182632014197841308256778100734507921171340976745181811453114359601567630266581612086299579956232814859173722594210980415949246441148960544899074336425669196071197575292899273335933685302734375e-201",
@@ -24031,7 +24031,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6444911422435815717935567488067568561472530826385589490024200542757825447123401584390712520300946058410067857475397034470881120986994381365810363377125656592081526241599931381642818450927734375e-201",
@@ -24159,7 +24159,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568439816950095241088002786413662530889489525414595918693806676461806250527067638769646657137394598043095198373804982423049247761321948009084680124617348917492876125834300182759761810302734375e-201",
@@ -24287,7 +24287,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182216437350072666834362008188604376105918284871545557580453678116178541611922191477873560180551554459628751196285452695030246820564303912260770479717396364005566056221141479909420013427734375e-201",
@@ -24415,7 +24415,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6568439823915391270788818669087275257065657804167627112355802809085123504284917121346847636439017621637601010315718184618422790766585594518814174278312743859853384265079512260854244232177734375e-201",
@@ -24543,7 +24543,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29305363347256281118314692215697055823734283309642786248534700850813018879951502050755419852525769256076067866699688452053266400244212596801837979347874450775091048626563861034810543060302734375e-201",
@@ -24671,7 +24671,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182634066039964471179628739283522976442379551458318879779472931868973302411135163712446384053893264356797970902968291206072426181857517595899354799818779804265744814983918331563472747802734375e-201",
@@ -24799,7 +24799,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6445288592808090190316844317428471464031318153987809147928432019554502282417664511900524620091680417741986947935930213486160022185387528888214644394775119928819862025193287990987300872802734375e-201",
@@ -24927,7 +24927,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182214390374472902894058161341328865218030487912318687227860583898062473449265115697114982057796683231652601625510457125492595895061313411200141519955507385386539453975274227559566497802734375e-201",
@@ -25055,7 +25055,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29182632012099068835907926077305092755413833436031796968104435355117175357595643561525673339522572884096136574958912764202970259229743424438567803491976181129441414441316737793385982513427734375e-201",
@@ -25183,7 +25183,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "29059480788669880835564336531445277140602455537826046317836227348124756412319372406722752925203272884900069736276917973911067997154316163882497038223654516053695573418735875748097896575927734375e-201",
@@ -25311,7 +25311,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-369345979830661009195061366942146419692735221608105142628645825379720970069265269495144821538534254584873711543770504393629345288698071417706330160321027966663365305066690780222415924072265625e-201",
@@ -25439,7 +25439,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-246194742356497515081397403335202287137334172890981237681089461029898549148876403361408390637534986362352881433771373729063210147563411613032760216442963729921444837600574828684329986572265625e-201",
@@ -25567,7 +25567,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245815525008622736645273545144632520942916071644408634307946153730754409211596219241458186847521999149973344989605225543094240910336110583144878321778560581467587553561315871775150299072265625e-201",
@@ -25695,7 +25695,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22367959041450365427579360666595073724943390570630501876471704253191278871092258222107836462392709672959180333401809983640199493702506110909116872502758709140291415451429202221333980560302734375e-201",
@@ -25823,7 +25823,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-246192468092995284803754131579153879179225550010287727981850774487198130565548324018202307086194807600018347246421735233267312917789260434392194072336125520994443149902508594095706939697265625e-201",
@@ -25951,7 +25951,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-122666347804207926218729104544824206198163273133569247386450234060216120586251389532983175318322192051498336150371527304022234175984760042034234242222003052891210472807870246469974517822265625e-201",
@@ -26079,7 +26079,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491110272557838877002996806359954393132199870949377807730655992084645782128935903002172433350887795682708928515544604625576587622044569353393013940215459933735786535180523060262203216552734375e-201",
@@ -26207,7 +26207,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245813243741893854130512494741451259043788220276276688787742686780020378277046311461795027580062272470366960387969002129605078747820799048668470774777795873067276488654897548258304595947265625e-201",
@@ -26335,7 +26335,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491110279561065370870727741528000816602967271627841497339705855484093591579146597605590430043046307700325658102089062787353290199228924811095984580603356073336129838935448788106441497802734375e-201",
@@ -26463,7 +26463,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368378944441690717361043894294036141980139617474220876238001116260191804551727460002090766040904008058154134721123244511905605320599852139803008832844542774775931093245162628591060638427734375e-201",
@@ -26591,7 +26591,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-246194744417354262514955494169709215490004949866625504743809471960083674153377815754817398018117969342023548962223661120517221201824536650503059978197829826829234889373765327036380767822265625e-201",
@@ -26719,7 +26719,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-122666349903074038875649543292655532917971866993659051986110903249976289392542652899189895551387901026141197384931053533548950251967873851785467017813137380333188275471911765635013580322265625e-201",
@@ -26847,7 +26847,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491110270496903386882392734171233849131110153214370404508056843254583475983105082078461138048144775186276461849677334188354712164440322202736175804019778945441743189803673885762691497802734375e-201",
@@ -26975,7 +26975,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-122666342899847386638517249792039411198043743859498362722837218483615762879817653409286215360373959850426513212416772902180423789362545499910433894849050295849934855141327716410160064697265625e-201",
@@ -27103,7 +27103,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22614257180441042460899039352505249960013206916171742507704615540688776749223063442126720461620324666210212709773297768007362181220811919409463007488484374840620461100115790031850337982177734375e-201",
@@ -27231,7 +27231,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491527899224726446389074181542044961106735281819354247225277848923780049256067871035575480613021520958841526692485557651352161786777751958887695813197292460383636125698103569447994232177734375e-201",
@@ -27359,7 +27359,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245815520104089828111002842928853362390682322685336691126847572699777675192409896639781424573999322240332531649545170216963625450483987453153354916742835689635882090442464686930179595947265625e-201",
@@ -27487,7 +27487,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491110277462292884477894056674390358156367370884891900872492521619939857304606444768143718158838332705111885945300173815454523379830222499523644124111952657951718492768122814595699310302734375e-201",
@@ -27615,7 +27615,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491527899186889450116860355995603033523097278257945356980258456711744154618991930763612882136397618065053141856657480786956387548621467480427092003650822726878999446853413246572017669677734375e-201",
@@ -27743,7 +27743,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368376675791957429181394759268441403558982422644963274605329644444133217090719474014453620278638801163006116858219274801803870932540531667056200857183166641473093250169767998158931732177734375e-201",
@@ -27871,7 +27871,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-369457573042039540462911911919872823651958330253904972289049078809090428237302021234260637192574889117378643294012079902407812126060129901692288489586414590437613014728412963449954986572265625e-201",
@@ -27999,7 +27999,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245929178485759871728024298547060060669047220323691849611298005985741135428014169114391760285977419642998308934913448944201998498089051361677879171626671939154817891903803683817386627197265625e-201",
@@ -28127,7 +28127,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22367847441914218254516888631446971513726384759036046600064565645807779863163003799001517280552387355352251683880007000144945054669495941122543059679009767870550007273777737282216548919677734375e-201",
@@ -28255,7 +28255,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245926897257040354436611080830921070896905129412072843442427297811770602216533705559299196796515099839749240502842296678038295519194117969085617444687831556482393580154166556894779205322265625e-201",
@@ -28383,7 +28383,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22490996626083850193587816087732118833494884003051769874354806628699573789096374041740832243238580344842851962354062556317057517388872487722947917848973463372796999237834825180470943450927734375e-201",
@@ -28511,7 +28511,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368267344905464801614167331840501925090945205419887366507051774465372441703877213927437369289779608784461837577116750677449977823635528357874919361584185872882102330549969337880611419677734375e-201",
@@ -28639,7 +28639,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-245929171520370215760185391727553553354708724087444257649056624683890693934776342798706354680018770418099569997027168725321167676048386575804019344945218483733384573497460223734378814697265625e-201",
@@ -28767,7 +28767,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22490996626046013197315582160405822601210799631298993438098052700310594588741072604208273321249397228771046240669911045325805175684962469264485811722468176776512649439609958790242671966552734375e-201",
@@ -28895,7 +28895,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22491414247808540385490864874801493728725983561823928088275648071741635594495259252728508585255195755547214715533771703622780762062419086735514574073072600890466077316887094639241695404052734375e-201",
@@ -29023,7 +29023,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368265078316667003555118031721772681337422358968583209761320024004450340145466293446524646454001427549803374640641144946778482312314072416607515697887197114734902925192727707326412200927734375e-201",
@@ -29151,7 +29151,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-369080404565297846296836584870583584052919788913750075832018256391120134342179321729542768607362919338476367134787084077012473701108396557640781688821619843654531223364756442606449127197265625e-201",
@@ -29279,7 +29279,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22367845393043085011874512575453881412228034468496164359229510859029325245801990861376986592691859772568014355072473465108536204166830676553992797599471585578978505282066180370748043060302734375e-201",
@@ -29407,7 +29407,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368265289031105065104076214220495303564112835487047980483188152243640562560554088519739607773485241892851956328305789054217562922166183542900104612763910461037397681138827465474605560302734375e-201",
@@ -29535,7 +29535,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22368263022480144263317244890540476016126796375325034380523673730687946745310356161993701340324834167645991888311525336711979269084613724557636780889183746034998279128558351658284664154052734375e-201",
@@ -29663,7 +29663,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "22245111791296603614893091614259274443688690687609656903760734658058766613281719313028179972704063863160397311870738523959443060115478509823775578137564599978670543123371317051351070404052734375e-201",
@@ -30569,7 +30569,7 @@
           ]
         ],
         "working_dps": 60,
-        "material_scope": "exact decimal public point pair"
+        "material_scope": "fixed material pair with exact decimal entries"
       },
       "weights": [
         {
@@ -30876,7 +30876,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "0",
@@ -30994,7 +30994,7 @@
           "sample_count": 12,
           "total_comb": 19,
           "enumerated_exactly": false,
-          "extrema_coverage": "sampled arrangements only; no global-extrema claim",
+          "extrema_coverage": "sampled arrangements only",
           "sampled_response_log_hull": {
             "lower": "-5208032536433787454147123070598475291776680374260507367323091891741443648349935809901764753803001031295493824671784129936517376226535563280237226189387129970942424961322103627026081085205078125e-190",
             "upper": "-520803253642555670068039506196496611375583222021433207361145576946571425733706238387373203401980888447831594265245766398737105783595599184720067351977057686085448295898459036834537982940673828125e-192",
@@ -31160,7 +31160,7 @@
             },
             "error_formula": "tanh((log(b)-log(a))/2)",
             "representative_formula": "z=2ab/(a+b); log(z)=log(a)+log(2)-log1p(exp(log(a)-log(b)))",
-            "interpretation": "optimum over the recorded samples only; not a full-family upper bound"
+            "interpretation": "optimum over the recorded samples of this weight"
           },
           "seed": 20997888,
           "samples": [
@@ -31236,7 +31236,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "82307534667280086335091780208481540461752937113097087889904697448367386152438110939470565415165139101315879922694848637749762286649216557884487258803045926780495022967443219386041164398193359375e-203",
@@ -31358,7 +31358,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "2492686325670684200617729354632727809109059854826597132856405202345875213985811758176184391826544591680923489365366360335372195173906536709927975894811845447573972478494397364556789398193359375e-203",
@@ -31480,7 +31480,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1774593930480369801344870955976276354223219997508582526969696295852272955131242663234521105417673030721554573718723446518197306431829929351806640625e-203",
@@ -31602,7 +31602,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "381331514383350330348531108092222375434533498755314705970581859485731324948497236260296756756717486473327185874347688976371273383847437798976898193359375e-203",
@@ -31724,7 +31724,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5113975462227190657449780306651512992997297636941043646929678147842146870981808144168364698650401848766219416361312812897047815985642802175817150066305938338473424664698541164398193359375e-203",
@@ -31846,7 +31846,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "6137417191099777439870664749754374592615899085842042900405149986048425820655985713809112635921915218367080466872068105453619235589712843648158013820648193359375e-203",
@@ -31968,7 +31968,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "346434879612128347887205614524116573961204337688017878795911404244252881050482933624616013796481475453317770727636537982869553657874023980061360672433323770746937952935695648193359375e-203",
@@ -32090,7 +32090,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "168861484286277237176448820908841658404686155919858656170947720658080438514709004729383565246038823379221050027511019200583743678450589704954234808974289361316323265782557427883148193359375e-203",
@@ -32212,7 +32212,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "12591474583743460446740576849757413481465763715592446980953110536487239573009199647621958051925448858267232035506276444092321753487340174615383148193359375e-203",
@@ -32334,7 +32334,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-986013434469805924215575159081259010455623242688236227863122798426122318882278873567691617431182601180767767490298325583353289403021335601806640625e-203",
@@ -32456,7 +32456,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "710743046699744771624417112584559876761958692121383769691739393940093362460105095573562964210680116603333943640784105454634484539547050439833864032834753743372857570648193359375e-203",
@@ -32578,7 +32578,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "10491791429432733771199628408934478448694896463296387689192442987428903114661401795558162868782025794592868422195851683343529006660647265119189197601912155732861720025539398193359375e-203",
@@ -32696,7 +32696,7 @@
           "sample_count": 12,
           "total_comb": 969,
           "enumerated_exactly": false,
-          "extrema_coverage": "sampled arrangements only; no global-extrema claim",
+          "extrema_coverage": "sampled arrangements only",
           "sampled_response_log_hull": {
             "lower": "-5224776642364533767821415885677513204007366671342588495695960025558705594004570118359395678298723130642626927426745336776599394828621477474237528463980287547763214917040386353619396686553955078125e-193",
             "upper": "-5224776642355750773346952593428117079511902698389474006016097157286810923004165263531544351338555048167608729750635311588694504702260703683881249962363203971638103695340760168619453907012939453125e-193",
@@ -32862,7 +32862,7 @@
             },
             "error_formula": "tanh((log(b)-log(a))/2)",
             "representative_formula": "z=2ab/(a+b); log(z)=log(a)+log(2)-log1p(exp(log(a)-log(b)))",
-            "interpretation": "optimum over the recorded samples only; not a full-family upper bound"
+            "interpretation": "optimum over the recorded samples of this weight"
           },
           "seed": 20997962,
           "samples": [
@@ -32942,7 +32942,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "79277997891298999137903991557108681276354282804979349958773435351936102483409982470833241493312447270032264173983708352502797077359544409412496706487352877978924681201533530838787555694580078125e-203",
@@ -33068,7 +33068,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-537031763446365463306214888528110458123615577005722021612953861832721221959287152479240453184861807622956828425820954285306205628147094593830827128386022628614426821513916365802288055419921875e-203",
@@ -33194,7 +33194,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "84800220992950770535709509563114268270861996968291799712753881161972234545445218721943565436217173433296483589012331145488955045057057870675387916566925934624965321972922538407146930694580078125e-203",
@@ -33320,7 +33320,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-3107864567553175210183305913359007567872519332782583697538928096678264699854178456302814840372589376878596160312839027557164065316399367617353796493240292164728089119307696819305419921875e-203",
@@ -33446,7 +33446,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "5113975462937933677312363736231548991243354851393186118738934311328484432789604288835477728299878980950243491750572318809886615089873077585221864023445892399877266143448650836944580078125e-203",
@@ -33572,7 +33572,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-3029723751682151958251735391525461260282899828839376609728323701669166159166401782481621032083741668894315587853576990696508187219222663258476119899661842260751853928013588301837444305419921875e-203",
@@ -33698,7 +33698,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "80792674512061234654673792839692175539714473911845287467308242836676788907376001058367909648782291146994835317099539897561973827869634189826285882604054063016452147394375060684978961944580078125e-203",
@@ -33824,7 +33824,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-3107875058646944242507506473554276876373691791629354773644358772654368651888987769125320070429323364698049454796288022389715274109628644203632305380302636166334195877425372600555419921875e-203",
@@ -33950,7 +33950,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1514860155212476361139266175585148743196723900716617762342624840574104229473399266695955336076361568252132207896368694878053966356483108544384855845862762613318608373447204940021038055419921875e-203",
@@ -34076,7 +34076,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-1514855041225396899843372255648007045049840632226940156688079670763872416936350066495940089744031130194945247764529637632244663820602753315377109858438746392561569109602714888751506805419921875e-203",
@@ -34202,7 +34202,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "82307531559405027012010506182127294885775023687394263869379894371734893615308409125955089314940244562896067656622901315601395768887598436157966790723797441409192998662547324784100055694580078125e-203",
@@ -34328,7 +34328,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "165753609226932631026479614332620170381704872865296540730265503342804039644742623197073247297140010923627568983151771229914318908170421727623519117696127000982642130111344158649444580078125e-203",
@@ -34446,7 +34446,7 @@
           "sample_count": 12,
           "total_comb": 92378,
           "enumerated_exactly": false,
-          "extrema_coverage": "sampled arrangements only; no global-extrema claim",
+          "extrema_coverage": "sampled arrangements only",
           "sampled_response_log_hull": {
             "lower": "-5275008960156523440677852602475280463150041524965982040345439491882907190218368621467292039373180157809220334906388670561127422973810039455517487604088136717017665233697698567993938922882080078125e-193",
             "upper": "-5275008960147080799109014344207142008965370575212709080964510803790235341094186917520064206042232036873323213483075950361031373478846229249868923880879335343296876459362465539015829563140869140625e-193",
@@ -34612,7 +34612,7 @@
             },
             "error_formula": "tanh((log(b)-log(a))/2)",
             "representative_formula": "z=2ab/(a+b); log(z)=log(a)+log(2)-log1p(exp(log(a)-log(b)))",
-            "interpretation": "optimum over the recorded samples only; not a full-family upper bound"
+            "interpretation": "optimum over the recorded samples of this weight"
           },
           "seed": 20998184,
           "samples": [
@@ -34704,7 +34704,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "70188816312434042097328873133035810717861696081883023175505270610676812203435380521878341258004580085562105266424758257836258655730781993656850920805154690762517333268988295458257198333740234375e-203",
@@ -34842,7 +34842,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-9626213342311323439542166072261468812633194618784373371629777901597829118772653940164115387750211242265306106677212486700498751963850500064649775354788142911477422103416756726801395416259765625e-203",
@@ -34980,7 +34980,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "84800202346071259241842375774448028720096399188981104779957221415656629573637514594977589121012052050161334904299496891992632760821135901665589496779460408626416523247826262377202510833740234375e-203",
@@ -35118,7 +35118,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "78740767273800975020294311941407632755525163120756052797311643462789302530035856232795794157737762228920721391598279579727350434492894401691614284722795479021240083739030524156987667083740234375e-203",
@@ -35256,7 +35256,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-7574148120760788964001305848779737682280128414488454902834610802287993337037297735168675487678619317764949241139010171714322986602970727234066366305811381087753630936276749707758426666259765625e-203",
@@ -35394,7 +35394,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-3566601639837013570326887615764409033244957878845674848925647462788515494364777786147012953262120860728838518158260182011772395269327682898355102235712389691091317445170716382563114166259765625e-203",
@@ -35532,7 +35532,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "78740954582485245041198927470113661429037457701755256466212860152331802879347348331192722368954708460103814946523237518353049784334521546365543871116485750982771918415892287157475948333740234375e-203",
@@ -35670,7 +35670,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-4544412705584510764585308423880220711688628502071704887952951589705642955236463628064441247421805757606994800789688994459876042331637024213161814910713100224004534766208962537348270416259765625e-203",
@@ -35808,7 +35808,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "81770484809766562239017018616967003110008917359219552440831301978393215868340353857800713448820665706551467091456712398870082027598676881745298367854999331549858965217936201952397823333740234375e-203",
@@ -35946,7 +35946,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "76248268257221312061192808728125063800467739077026824592292800721813989873544606932106428883312366264277886064758416558956810847312325383303192131368894966791938117012250586412847042083740234375e-203",
@@ -36084,7 +36084,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "81770491358873768214642864905426656708214904171721460438441865063636330086430573990207500782130473612412729067727526224029413049363811117747750540564097808393650979041922255419194698333740234375e-203",
@@ -36222,7 +36222,7 @@
                   ]
                 ],
                 "working_dps": 60,
-                "material_scope": "exact decimal public point pair"
+                "material_scope": "fixed material pair with exact decimal entries"
               },
               "eta": {
                 "lower": "-3029558766473635859533427711627237862328077315612027888314325081595195267421321991994644470174355401331976296201048656855346862350032700150997665776799773473815236002337769605219364166259765625e-203",

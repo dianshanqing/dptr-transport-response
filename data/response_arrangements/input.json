@@ -21,7 +21,7 @@
       ]
     ]
   ],
-  "response_definition": "h=(I-P)^(-1)b; p=h at zero-based layer 0, group 0",
+  "response_definition": "h*=(I-P)^(-1)d; d is the one-step detection vector. p is the entry of h* at zero-based layer 0, group 0.",
   "configs": [
     {
       "L": 96,

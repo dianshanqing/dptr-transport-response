@@ -59722,8 +59722,8 @@
     "overlap_compatible": 36,
     "contradictions": 0
   },
-  "scope": "fixed material point, L64,w2, complete predefined finite family only",
-  "display": "22 significant digits outward; exact endpoint fractions accompany epsilon_star and R_star; no finite precision implementable representative claimed",
-  "input_sha256": "bf62accce68b1b0421ae99823ca62c1215adfd1cdb7afe03dbfba94a8c981e20",
-  "last_record_sha256": "bbf54303d2ccdbcb5ccf166e8d06017023483556bba17381ece198fd770beb2c"
+  "scope": "All 1,891 position pairs and 1,891 spacing and boundary constraints at the fixed material pair.",
+  "display": "Bounds are rounded outward to 22 significant digits. Exact endpoint fractions are stored for epsilon_star and R_star.",
+  "input_sha256": "afc79a1dcf6bf6beed5cda91489b3fd4231b0f57ec849160549e0183e18b31c9",
+  "last_record_sha256": "d1b601e20b724acbe6fb2ce566a8ab82dac056fdbdbbbe65887cfa8f296deef9"
 }

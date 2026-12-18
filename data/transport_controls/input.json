@@ -1,0 +1,22 @@
+{
+  "tolerance": "0.02",
+  "reference_G0": [["0.60", "0.15"], ["0.05", "0.45"]],
+  "proportional_factor": "0.5",
+  "perturbed_G0": [["0.6007", "0.1493"], ["0.0504", "0.4494"]],
+  "perturbed_G1": [["0.2992", "0.0756"], ["0.0245", "0.2258"]],
+  "equal_count": {
+    "length": 64,
+    "A_one_based": [28, 37],
+    "B_one_based": [32, 33]
+  },
+  "unequal_counts": {
+    "length": 1060,
+    "groups": 26,
+    "first_layer_one_based": 20,
+    "group_stride": 40,
+    "offsets": [0, 1, 9],
+    "populated_pairs": 19,
+    "extra_layer_B_one_based": 780,
+    "budget": 39
+  }
+}

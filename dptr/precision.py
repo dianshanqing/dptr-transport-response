@@ -1,4 +1,4 @@
-"""Finite-layout sufficient certificates over the published 4,818-point grid."""
+"""Finite-layout certificates on the prescribed 4,818-point grid."""
 from __future__ import annotations
 import csv
 import json
@@ -39,11 +39,11 @@ def reproduce(output_dir: Path) -> dict:
         writer.writeheader()
         writer.writerows(rows)
     metadata = {
-        "scope": "Uniform closed material box; sufficient certificates; failure does not prove impossibility",
+        "scope": "Sufficient conditions for finite layouts over the closed material box.",
         "interval_dps": 60,
         "grid_definition": "scan_points() in dptr.precision; exact parameter tuples retained in certificates.jsonl",
         "interval_certificate": core,
-        "original_theorem_window": theorem_window(core),
+        "full_profile_window": theorem_window(),
         "representation_certificate": model.representation_certificate(),
         "rows": len(rows),
         "uniform_equivalence_passes": sum(row["pass_uniform_equivalence"] for row in rows),
@@ -86,6 +86,7 @@ def check(data_dir: Path) -> dict:
     metadata = read_json(data_dir / "certificates.json")
     require(type(metadata.get('interval_dps')) is int and metadata['interval_dps'] == inputs['interval_dps'],
             "precision metadata/input working precision mismatch")
+    require(metadata["full_profile_window"] == theorem_window(), "full-profile window mismatch")
     with (data_dir / "precision_grid.csv").open(encoding="utf-8-sig", newline="") as stream:
         rows = list(csv.DictReader(stream))
     with (data_dir / "certificates.jsonl").open(encoding="utf-8") as stream:
@@ -124,11 +125,11 @@ def scan_points():
                 if budget <= maximum or budget == 1:
                     for epsilon in ("0.02", "0.05", "0.1", "0.2"):
                         points.add((length, guard, budget, epsilon))
-    # A compact regular slice for the second preview; invalid budgets retained.
+    # A compact regular slice for the 256-layer layout; invalid budgets retained.
     for guard in range(10, 29):
         for budget in range(1, 9):
             points.add((256, guard, budget, "0.02"))
-    # Small-depth boundary search for the explicitly requested uniform window.
+    # Small-depth boundary search for the 2% to 20% window.
     for length in range(4, 81):
         for guard in range((length - 4) // 3 + 1):
             if (length - guard - 2) // (guard + 1) >= 2:
@@ -151,28 +152,28 @@ def flatten(length, guard, budget, epsilon, certificate):
             elif isinstance(value, (bool, int, float, str)):
                 row[group + "_" + key] = value
     row["worst_pair"] = json.dumps(certificate["decoder"].get("worst_pair"))
-    # Retain every prerequisite and its interval margin, without another report.
+    # Retain every prerequisite and its interval margin.
     row["localization_conditions"] = json.dumps(
         certificate.get("localization_checks", {}),
         ensure_ascii=True, separators=(",", ":"))
     return row
 
 
-def theorem_window(core):
-    """Endpoint margins imply the entire original all-depth epsilon window."""
+def theorem_window():
+    """Bound the accuracy window for all substitution counts using its endpoints."""
     iv = model.MPIntervalContext()
     iv.dps = 60
-    precise = iv.mpf([part.strip() for part in core["envelope_L0_monotone_upper"][1:-1].split(",")])
+    precise = model.interval_certificate_data()["metrics"]["envelope_L0_monotone_upper"]
     data = {}
     for name, ebar in (("coarse_Ebar_lt_0_02", iv.mpf(".02")),
                        ("monotone_Ebar_le_F_L0", precise)):
         representative = iv.mpf(".02") - model._finite_tanh(iv, ebar)
         decoder = -iv.ln(iv.mpf(".62")) - 2 * ebar - iv.ln(iv.mpf("1.5"))
         if not representative.a > 0 or not decoder.a > 0:
-            raise ArithmeticError("Original all-depth precision window was not certified")
+            raise ArithmeticError("All-profile precision window was not certified")
         data[name] = {key: model._finite_interval_record(iv, value) for key, value in
                       (("Ebar_upper_bound", ebar), ("representative_margin_at_0_02", representative),
                        ("uniform_decoder_log_margin_at_0_2", decoder))}
-    return dict(scope="Every L>=100000 with original logarithmic guard and every allowed k; 0.02<=epsilon<=0.2",
+    return dict(scope="Logarithmic spacing, L >= 100000, all substitution counts, 0.02 <= epsilon <= 0.2.",
                 endpoint_monotonicity="Representative margin increases and decoder margin decreases with epsilon",
                 margins=data)

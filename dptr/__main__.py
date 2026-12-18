@@ -15,7 +15,7 @@ def main(argv=None):
     rep=sub.add_parser('reproduce',help='run one complete calculation into a new directory')
     rep.add_argument('--task',required=True,choices=sorted(TASK_MODULES))
     rep.add_argument('--output-dir',required=True,type=Path)
-    fig=sub.add_parser('export-figures',help='export the four numeric source tables used for author-prepared figures')
+    fig=sub.add_parser('export-figures',help='export response and precision-window source tables')
     fig.add_argument('--output-dir',required=True,type=Path)
     fig.add_argument('--response-dir',type=Path)
     fig.add_argument('--precision-dir',type=Path)

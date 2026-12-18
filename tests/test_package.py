@@ -40,7 +40,7 @@ class PackageSafetyTests(unittest.TestCase):
     def test_release_missing_and_corrupt_file_fail(self):
         from dptr import validation, __version__
         with tempfile.TemporaryDirectory(prefix='dptr integrity ') as tmp:
-            root=Path(tmp)
+            root=Path(tmp).resolve()
             (root/'VERSION').write_text(__version__+'\n',encoding='utf-8')
             (root/'sample.json').write_text('{"exact":"1/3"}',encoding='utf-8')
             def manifest():

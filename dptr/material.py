@@ -211,8 +211,7 @@ def _finite_tanh(iv, value):
 def _finite_material_data(dps):
     """Cached whole-box constants in an isolated, fixed-precision context.
 
-    Reuse the original transfer/projector operations, without invoking the
-    full certificate or any file-writing entry point.
+    Compute transfer matrices and spectral projectors at the specified precision.
     """
     iv = MPIntervalContext()
     iv.dps = dps
@@ -298,7 +297,6 @@ def finite_layout_certificate(length: int, guard: int, budget: int,
     epsilon window require epsilon_lower.upper < epsilon <= 0.2 and
     epsilon < epsilon_upper.lower (the uncapped upper endpoint is strict).
     The strict lower endpoint reserves positive finite evaluation precision.
-    No historical theorem threshold is changed.
     """
     for name, value in (("length", length), ("guard", guard), ("budget", budget), ("dps", dps)):
         if isinstance(value, bool) or not isinstance(value, int):

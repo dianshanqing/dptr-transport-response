@@ -1,5 +1,5 @@
 {
-  "scope": "Uniform closed material box; sufficient certificates; failure does not prove impossibility",
+  "scope": "Sufficient conditions for finite layouts over the closed material box.",
   "interval_dps": 60,
   "grid_definition": "scan_points() in dptr.precision; exact parameter tuples retained in certificates.jsonl",
   "interval_certificate": {
@@ -24,8 +24,8 @@
     "Cv_D": "[0.67731608998978293454946106493214217013434327228628418981326709999, 0.85866228473025339220095825841267758643911516920619184717852667629]",
     "envelope_L0_monotone_upper": "[0.017076136760190604887873651127283301928769598473791332583552563619, 0.017076136760190604887873651127283301928769598473791332583552619529]"
   },
-  "original_theorem_window": {
-    "scope": "Every L>=100000 with original logarithmic guard and every allowed k; 0.02<=epsilon<=0.2",
+  "full_profile_window": {
+    "scope": "Logarithmic spacing, L >= 100000, all substitution counts, 0.02 <= epsilon <= 0.2.",
     "endpoint_monotonicity": "Representative margin increases and decoder margin decreases with epsilon",
     "margins": {
       "coarse_Ebar_lt_0_02": {
@@ -85,12 +85,12 @@
         "Ebar_upper_bound": {
           "lower": "0.0170761367601906048878736511272833019287695984737913325835525",
           "upper": "0.0170761367601906048878736511272833019287695984737913325835527",
-          "interval": "[0.017076136760190604887873651127283301928769598473791332583552561188, 0.017076136760190604887873651127283301928769598473791332583552619529]",
+          "interval": "[0.017076136760190604887873651127283301928769598473791332583552563619, 0.017076136760190604887873651127283301928769598473791332583552619529]",
           "native_lower": {
             "sign": 0,
-            "mantissa": "1756178803770863427226273080422304454905390347655497104356719",
-            "exponent": -206,
-            "bit_count": 201
+            "mantissa": "7024715215083453708905092321689217819621561390621988417426877",
+            "exponent": -208,
+            "bit_count": 203
           },
           "native_upper": {
             "sign": 0,
@@ -102,7 +102,7 @@
         "representative_margin_at_0_02": {
           "lower": "0.00292552281512367043374468143713310474214033458916485527565945",
           "upper": "0.00292552281512367043374468143713310474214033458916485527565953",
-          "interval": "[0.0029255228151236704337446814371331047421403345891648552756594584939, 0.0029255228151236704337446814371331047421403345891648552756595265581]",
+          "interval": "[0.0029255228151236704337446814371331047421403345891648552756594584939, 0.0029255228151236704337446814371331047421403345891648552756595241272]",
           "native_lower": {
             "sign": 0,
             "mantissa": "1203490281208290955493244419765994821506329528815441456677539",
@@ -111,9 +111,9 @@
           },
           "native_upper": {
             "sign": 0,
-            "mantissa": "1203490281208290955493244419765994821506329528815441456677567",
-            "exponent": -208,
-            "bit_count": 200
+            "mantissa": "601745140604145477746622209882997410753164764407720728338783",
+            "exponent": -207,
+            "bit_count": 199
           }
         },
         "uniform_decoder_log_margin_at_0_2": {

@@ -7706,7 +7706,7 @@
   "threshold": "0.02",
   "display_digits": 22,
   "endpoint_export": "native dyadic endpoint -> exact decimal; derived arithmetic exact Fraction; displayed bounds floor/ceiling",
-  "scope": "fixed public noncommuting material point, L64,w2 only; no full-box or query-order claims",
+  "scope": "Two substitutions among layers 2 through 63 of a 64-layer medium with fixed noncommuting material matrices.",
   "summary_boundary_rows": [
     1,
     4,

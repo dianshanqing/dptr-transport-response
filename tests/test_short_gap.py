@@ -1,6 +1,5 @@
 """Behavior tests for exact residuals, missing records, and interval classification."""
 import importlib
-import importlib.util
 from fractions import Fraction as F
 from pathlib import Path
 import tempfile
@@ -11,9 +10,15 @@ from unittest.mock import patch
 
 class ShortGapTests(unittest.TestCase):
     def module(self, name):
-        self.assertIsNotNone(importlib.util.find_spec('dptr'), 'functional package is required')
-        self.assertIsNotNone(importlib.util.find_spec('dptr.' + name), 'functional short-gap module is required')
         return importlib.import_module('dptr.' + name)
+
+    def test_source_identity_uses_canonical_paths(self):
+        pair = self.module('short_gap_pair')
+        expected = pair.source_hashes(True)
+        source = Path(pair.__file__).resolve()
+        alias = source.parent / '..' / source.parent.name / source.name
+        with patch.object(pair, '__file__', str(alias)):
+            self.assertEqual(pair.source_hashes(True), expected)
 
     def test_exact_solver_checks_physical_equations_and_bad_profile(self):
         pair = self.module('short_gap_pair')

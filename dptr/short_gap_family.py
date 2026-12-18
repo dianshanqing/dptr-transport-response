@@ -1,4 +1,4 @@
-"""Complete fixed-material 64-layer, two-substitution finite-family certificate.
+"""Response intervals for all two-substitution profiles at 64 layers.
 
 Every reproduction computes all 1,891 base profiles once, then derives all
 61 by 31 subfamilies using exact rational arithmetic on saved interval endpoints.
@@ -78,8 +78,8 @@ def derive(records):
            'preceding_decision':prev['decision'] if prev else None,'preceding_epsilon_star':prev['epsilon_star'] if prev else None,**chosen})
     return {'family_count':1891,'nonempty_count':len(extrema),'empty_count':1891-len(extrema),
        'rows':allrows,'summary_table':table,'monotonicity':monotonic,
-       'scope':'fixed material point, L64,w2, complete predefined finite family only',
-       'display':'22 significant digits outward; exact endpoint fractions accompany epsilon_star and R_star; no finite precision implementable representative claimed'}
+       'scope':'All 1,891 position pairs and 1,891 spacing and boundary constraints at the fixed material pair.',
+       'display':'Bounds are rounded outward to 22 significant digits. Exact endpoint fractions are stored for epsilon_star and R_star.'}
 
 def write_csv(path,rows,fields):
     with path.open('x',encoding='utf-8',newline='') as f:
@@ -95,7 +95,7 @@ def input_definition():
       'interval_dps':60,'log_width_limit':'1e-30','threshold':'0.02',
       'display_digits':22,'endpoint_export':'native dyadic endpoint -> exact decimal; derived arithmetic exact Fraction; displayed bounds floor/ceiling',
       'summary_boundary_rows':[1,4,8,12,16],
-      'scope':'fixed public noncommuting material point, L64,w2 only; no full-box or query-order claims'}
+      'scope':'Two substitutions among layers 2 through 63 of a 64-layer medium with fixed noncommuting material matrices.'}
 
 def load_records(data_dir):
     input_hash=core.sha(data_dir/'input.json')

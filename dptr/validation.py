@@ -6,7 +6,7 @@ import json
 from pathlib import Path, PurePosixPath
 from . import __version__
 from .paths import PACKAGE_ROOT, DATA_ROOT, read_json, require, sha256
-from .runtime import TASK_MODULES, source_hashes
+from .runtime import INPUTS, TASK_MODULES, source_hashes
 
 EXCLUDED = {'.git','.venv','__pycache__','outputs','reruns'}
 
@@ -57,8 +57,24 @@ def check_indexes():
         for field in ['input_files','output_files']:
             for name in row[field].split(';'):
                 checked_path(name)
-    for name,checksum in read_json(DATA_ROOT/'input_manifest.json')['files'].items():
+    manifest = read_json(DATA_ROOT/'input_manifest.json')
+    require(manifest['version'] == __version__ and manifest['task_inputs'] == INPUTS,
+            'incorrect task manifest')
+    require(set(manifest['files']) == {path for paths in INPUTS.values() for path in paths},
+            'incomplete input manifest')
+    require({row['task'] for row in rows} == set(INPUTS), 'missing evidence task')
+    for row in rows:
+        task = row['task']
+        require(row['input_files'].split(';') == INPUTS[task], 'evidence input mismatch: '+task)
+        require(row['scope'] and row['verification_type'] and row['scientific_conclusion'],
+                'incomplete evidence description')
+    for name,checksum in manifest['files'].items():
         require(sha256(checked_path(name))==checksum,'input manifest mismatch: '+name)
+    for row in rows:
+        folder = TASK_MODULES.get(row['task'], ('figures', 'figure_sources'))[1]
+        recorded = read_json(DATA_ROOT / folder / 'run_metadata.json')['outputs_sha256']
+        require(set(row['output_files'].split(';')) <= {f'data/{folder}/{p}' for p in recorded},
+                'wrong evidence output: '+row['task'])
     return {'code_data_evidence_indexes':'PASS','evidence_items':len(rows)}
 
 def check_runtime_metadata():
@@ -68,6 +84,12 @@ def check_runtime_metadata():
         record=read_json(data_dir/'run_metadata.json')
         require(record['version']==__version__ and record['task']==task and record['status']=='completed','runtime version/task mismatch')
         require(record['source_sha256']==source_hashes(),'current code differs from recorded recomputation: '+task)
+        require(set(record['inputs_sha256']) == set(INPUTS[task]), 'incorrect task inputs: '+task)
+        expected = {p.relative_to(data_dir).as_posix() for p in data_dir.rglob('*') if p.is_file()
+                    and p.name != 'run_metadata.json'
+                    and p.relative_to(PACKAGE_ROOT).as_posix() not in INPUTS[task]}
+        outputs = set(record['outputs_sha256'])
+        require(expected <= outputs and outputs <= expected | {'input.json'}, 'incomplete output set: '+task)
         for name,checksum in record['inputs_sha256'].items():
             require(sha256(checked_path(name))==checksum,'recorded calculation input mismatch: '+name)
         for name,checksum in record['outputs_sha256'].items():

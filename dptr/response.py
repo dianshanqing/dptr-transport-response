@@ -24,10 +24,10 @@ DEFAULT_CONFIGS = (
 
 
 def default_input() -> dict:
-    """Complete fixed scientific inputs, excluding runtime/history metadata."""
+    """Fixed materials, layout and sampling policy."""
     return json.loads(json.dumps({
         "materials_exact_decimal": MATERIALS,
-        "response_definition": "h=(I-P)^(-1)b; p=h at zero-based layer 0, group 0",
+        "response_definition": "h*=(I-P)^(-1)d; d is the one-step detection vector. p is the entry of h* at zero-based layer 0, group 0.",
         "configs": DEFAULT_CONFIGS,
         "base_seed": 20261019,
         "seed_formula": "base_seed + 1009*L + 9176*g + 37*w",
@@ -53,14 +53,14 @@ def reproduce(output_dir: Path) -> dict:
     rows = [_config_data({**config, "seed": inputs["base_seed"]}, log_r) for config in inputs["configs"]]
     data = {
         "schema_version": 2,
-        "purpose": "Fixed-material response enclosures for Fig. 1 and Table S5",
+        "purpose": "Response enclosures by weight for fixed materials",
         "materials_exact_decimal": MATERIALS,
-        "material_scope": "one exact public noncommuting pair; not a box sweep",
-        "response_definition": "h=(I-P)^(-1)b; p=h at zero-based layer 0, group 0",
+        "material_scope": "One fixed pair of noncommuting material matrices with exact decimal entries.",
+        "response_definition": "h*=(I-P)^(-1)d; d is the one-step detection vector. p is the entry of h* at zero-based layer 0, group 0.",
         "eta_definition": "ln(p_x)-ln(p_0)-w ln(r)",
-        "envelope_provenance": "Supplementary Note 1.7 and finite-layout sufficient conditions",
+        "envelope_provenance": "Uniform spectral bounds and finite-layout gap criteria",
         "interval_output": "Exact decimal and native binary endpoints; midpoint is display only",
-        "sampling_policy": "enumerate below limit; otherwise near-left, near-right, evenly-spaced, seeded random",
+        "sampling_policy": "Enumerate up to and including the limit. Larger classes use boundary, evenly spaced and seeded random selections.",
         "generation_configs": inputs["configs"],
         "precision": {"start_dps": 60, "max_dps": 240, "target_log_width": "1e-30",
                       "rescaling": "exact positive dyadic point at each back-substitution step"},
@@ -140,7 +140,7 @@ def _validate_solver_record(record, kind):
         require(record.get('method') == 'interval block Thomas with positive point log scaling',
                 "response solver method mismatch")
     else:
-        require(record.get('material_scope') == 'exact decimal public point pair', "ratio material scope mismatch")
+        require(record.get('material_scope') == 'fixed material pair with exact decimal entries', "ratio material scope mismatch")
 
 
 def validate_data(data: dict) -> dict:
@@ -283,8 +283,7 @@ def _log_response_once(length, selected):
 
     D_i = I - (G_i/2) B_(i-1), B_i = D_i^(-1) G_i/2.
     Back-substitution is h_i = B_i h_(i+1), with h_(L+1) = (1,1).
-    Each rescaling uses an exact positive endpoint (a scalar point), not an
-    uncertain interval normalization that would multiply wrapping at each step.
+    Each rescaling uses a positive dyadic endpoint to limit interval widening.
     """
     ctx = mp.iv
     halves = [ctx.matrix(table) / 2 for table in MATERIALS]
@@ -331,7 +330,7 @@ def certify_log_response(length, defect_sites, *, start_dps=60, max_dps=240,
 
 
 def certify_log_r(*, start_dps=60, max_dps=240, target_width="1e-30"):
-    """Point-pair r enclosure; no full material-box interval enters w log r."""
+    """Enclose log(r) for the specified material pair."""
     previous = mp.iv.dps
     try:
         for dps in _precision_schedule(start_dps, max_dps):
@@ -350,7 +349,7 @@ def certify_log_r(*, start_dps=60, max_dps=240, target_width="1e-30"):
             value = ctx.ln(r)
             if Decimal(_width_upper(value)) <= Decimal(str(target_width)):
                 return {**_interval_dict(value), "working_dps": dps,
-                        "material_scope": "exact decimal public point pair"}
+                        "material_scope": "fixed material pair with exact decimal entries"}
     finally:
         mp.iv.dps = previous
     raise ArithmeticError("point log r enclosure did not reach requested width")
@@ -449,7 +448,7 @@ def _sample_minimax(log_responses, enumerated_exactly):
         "representative_formula": "z=2ab/(a+b); log(z)=log(a)+log(2)-log1p(exp(log(a)-log(b)))",
         "interpretation": ("encloses the actual optimum over all arrangements of this weight"
                            if enumerated_exactly else
-                           "optimum over the recorded samples only; not a full-family upper bound"),
+                           "optimum over the recorded samples of this weight"),
     }
 
 
@@ -512,7 +511,7 @@ def _config_data(config, log_r):
                 "sample_count": len(samples), "total_comb": math.comb(count, weight),
                 "enumerated_exactly": len(samples) == math.comb(count, weight),
                 "extrema_coverage": ("all arrangements" if len(samples) == math.comb(count, weight)
-                                     else "sampled arrangements only; no global-extrema claim"),
+                                     else "sampled arrangements only"),
                 "sampled_response_log_hull": _hull([s["lnp"] for s in samples]),
                 "sampled_log_ratio_hull": _hull([s["log_ratio"] for s in samples]),
                 "sampled_eta_hull": _hull([s["eta"] for s in samples]),
@@ -528,7 +527,7 @@ def _config_data(config, log_r):
 
 
 def run_checks():
-    """Catch orientation, boundary, missing w factors, and overwrite mistakes."""
+    """Check boundary orientation, residual weighting and output handling."""
     def exact_dense_response(labels):
         # Independent Fraction Gaussian elimination of the physical equations;
         # no block reduction, spectral projector, or floating arithmetic.
@@ -657,7 +656,7 @@ def run_checks():
     return {"passed": True, "exact_fraction_profiles": cases,
             "checks": ["dense original equations", "one-layer values",
                        "w-amplified r error", "zero identity", "bad inputs",
-                       "precision failure", 
+                       "precision failure",
                        "spectral r versus physical response", "sampling coverage",
                        "zero-only width", "uncertified layout labeling",
                        "known minimax pair", "singleton and overlapping extrema"]}

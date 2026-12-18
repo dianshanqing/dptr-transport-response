@@ -1,5 +1,5 @@
 {
-  "scope": "Exact finite-case conditional-time identities; reference gauges only, not certified h0 construction or asymptotic bounds.",
+  "scope": "Exact conditional detection times and diagonal scaling identities for finite chains with reference gauges.",
   "simple_cases": [
     {
       "name": "self_loop",

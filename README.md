@@ -1,92 +1,97 @@
 # Transport Response and Material Information
 
-**DPTR, version 2.0.0.** This research package contains finite transport response calculations, material-box interval certificates, accuracy-window calculations and exact finite-chain consistency checks. Scientific data IDs and commands are independent of a manuscript title or publication venue.
+**DPTR 3.1.0** computes the probability that a particle escapes through the right boundary of a layered, two-group absorbing medium. A particle can revisit the same layer many times before detection. Two media with the same number of substituted layers can therefore have different detection probabilities.
 
-## Installation and read-only check
+DPTR compares arrangements at fixed substitution count and calculates when a single response estimate meets a given relative tolerance across a whole family of profiles. The distribution includes the model inputs, interval certificates, exact rational solutions and source tables for plotting.
 
-Use Python 3.13 (validated with CPython 3.13.9) and mpmath 1.3.0. Create the virtual environment outside the repository. From the extracted `dptr-transport-response` root, these commands create a sibling environment and use its interpreter directly; activation is not required.
+## Start here
 
-Windows PowerShell:
+Run the commands from the project root. They create a virtual environment next to the project and install the dependency pinned in requirements.txt. The tested environment is CPython 3.13.9 with mpmath 1.3.0 on Windows. All calculations run offline after installation.
+
+**Windows PowerShell**
 
 ```powershell
-python -B -m venv ../dptr-venv
-../dptr-venv/Scripts/python.exe -B -m pip install --require-hashes -r requirements.txt
-../dptr-venv/Scripts/python.exe -B check.py --check
-../dptr-venv/Scripts/python.exe -B -m unittest discover -s tests
+python -B -m venv ../dptr-env
+../dptr-env/Scripts/python.exe -B -m pip install --require-hashes -r requirements.txt
+../dptr-env/Scripts/python.exe -B check.py --check
+../dptr-env/Scripts/python.exe -B -m unittest discover -s tests
 ```
 
-Linux/macOS:
+**Linux and macOS**
 
 ```sh
-python3 -B -m venv ../dptr-venv
-../dptr-venv/bin/python -B -m pip install --require-hashes -r requirements.txt
-../dptr-venv/bin/python -B check.py --check
-../dptr-venv/bin/python -B -m unittest discover -s tests
+python3 -B -m venv ../dptr-env
+../dptr-env/bin/python -B -m pip install --require-hashes -r requirements.txt
+../dptr-env/bin/python -B check.py --check
+../dptr-env/bin/python -B -m unittest discover -s tests
 ```
 
-Use a fresh environment path if `../dptr-venv` already exists. Only mpmath and the Python standard library are required. No network access is needed after installation. No manuscripts, parent workspace, external solver, plotting software or author-specific paths are required. In the remaining commands, `python` means this environment's interpreter. The read-only check preserves release files; unit tests may create temporary test outputs, including an empty `outputs/` directory.
+The read-only check verifies file hashes, task inputs, calculation records and numerical identities. It recomputes the exact controls and derived tables. Run the commands below to solve all transport instances and rebuild the full grid.
 
-The check verifies the exact release file set, SHA-256 checksums, dependency/evidence indexes, source/input provenance and all saved datasets. It checks exact residuals, native interval endpoints, strict comparisons, enumeration and subset coverage, and the family record chain. It repeats finite rational algebra and center/figure postprocessing; it does not rerun all transport profiles or the accuracy grid. Frozen files are unchanged. A failed check returns nonzero, including under Python -O.
+## Reproduce the calculations
 
-SHA256SUMS.txt covers every release file except itself. The ZIP digest is supplied outside the archive. Hashes detect changes; numerical checks establish the additional recorded consistency properties.
+Use the same interpreter throughout. In the commands below, replace `python` with `../dptr-env/Scripts/python.exe` on Windows or `../dptr-env/bin/python` on Linux and macOS unless that environment is already active.
 
-## Complete recomputation tasks
+Each command creates a new output directory under `outputs/`, `reruns/` or outside the project. Existing destinations are left untouched and the command exits with an error.
 
-Each command performs the complete named task into a new directory. Existing output paths are refused, even when empty. Frozen code/input/data directories cannot be output destinations. Use a new path under outputs/ or reruns/, or an explicit new directory outside this package.
-
-```text
+```sh
 python -B -m dptr reproduce --task material-box --output-dir outputs/material-box
 python -B -m dptr reproduce --task response-arrangements --output-dir outputs/response-arrangements
 python -B -m dptr reproduce --task precision-grid --output-dir outputs/precision-grid
-python -B -m dptr reproduce --task center-analysis --output-dir outputs/center-analysis
 python -B -m dptr reproduce --task short-gap-pair --output-dir outputs/short-gap-pair
 python -B -m dptr reproduce --task short-gap-family --output-dir outputs/short-gap-family
 python -B -m dptr reproduce --task algebra --output-dir outputs/algebra
+python -B -m dptr reproduce --task transport-controls --output-dir outputs/transport-controls
+python -B -m dptr reproduce --task layout-bounds --output-dir outputs/layout-bounds
+python -B -m dptr reproduce --task pair-separation --output-dir outputs/pair-separation
+python -B -m dptr reproduce --task paired-layouts --output-dir outputs/paired-layouts
+python -B -m dptr export-figures --response-dir outputs/response-arrangements --precision-dir outputs/precision-grid --output-dir outputs/source-tables
+python -B -m dptr reproduce --task center-analysis --output-dir outputs/center-analysis
 ```
 
-| Task | Scientific scope and output |
-|---|---|
-| material-box | Eight independently varying material entries; 20 core metrics, 153 endpoint comparisons and 18 conservative threshold cells, at 60-digit precision |
-| response-arrangements | One fixed material pair; 242 profiles: L=96 and L=192 exhaustive (42/163), L=512 selected/sampled (37) |
-| precision-grid | All 4,818 prescribed configurations with complete interval certificates; 1,043 pass the conservative uniform criterion |
-| center-analysis | 100-digit interval postprocessing of saved L=192 inputs; 5 weight summaries and 163 detail rows |
-| short-gap-pair | Two exact L=64 solutions, 256 zero original-equation residuals and strict admissible-output separation |
-| short-gap-family | Every pair among layers 2–63, all 1,891 profiles, all 61 by 31 subsets, candidates and selected summary |
-| algebra | Four simple chains and twelve fixed two-group/reference-gauge cases; exact clock and response identities |
+The export command above reads the newly computed responses and grid. Omit both input options to use the distributed files. `center-analysis` reads the distributed response intervals and reference error table.
 
-Successful commands write run_metadata.json with version, runtime, calculation type, input/source/output hashes, completion and elapsed time. Failures retain available diagnostics and return nonzero; use a different new directory after correcting a cause. Importing modules starts no calculations or file writes.
+Each task records source, input and output hashes, software versions and elapsed time in `run_metadata.json`. Compare the scientific fields across runs. Timestamps, timings and hashes derived from them can change. Preserve the original line endings when verifying file hashes.
 
-## Figure sources
+## Explore the data
 
-```text
-python -B -m dptr export-figures --output-dir outputs/figure-sources
-python -B -m dptr export-figures --response-dir outputs/response-arrangements --precision-dir outputs/precision-grid --output-dir outputs/figure-sources-new
-```
+| Task | Scope | Entry under `data/` |
+| --- | --- | --- |
+| material-box | 20 interval quantities, 153 comparisons including 18 threshold cells | [Spectral bounds](data/material_box/core_certificate.csv) |
+| response-arrangements | All profiles within budget at 96 and 192 layers (42 and 163). 37 selected profiles at 512 layers with 19 candidates | [Response intervals](data/response_arrangements/arrangements.json) |
+| precision-grid | 4,818 settings including out-of-range budgets. 1,043 pass the uniform test | [Finite windows](data/precision_windows/precision_grid.csv) |
+| center-analysis | Five substitution counts and 163 arrangements at 192 layers | [Center errors](data/center_analysis/center_errors.csv) |
+| short-gap-pair | Two exact 64-layer solutions with 256 zero residuals | [Exact comparisons](data/short_gap_pair/exact_comparisons.json) |
+| short-gap-family | 1,891 pairs and 1,891 combinations of separation and boundary constraints | [Subfamilies](data/short_gap_family/all_subfamilies.csv) |
+| algebra | 16 finite-chain checks of conditional time and scaling identities | [Exact identities](data/algebra/results.json) |
+| transport-controls | Six 64-layer contrasts and one 1,060-layer comparison across substitution counts | [Control data](data/transport_controls/comparisons.csv) |
+| layout-bounds | Single-site probability ratio, budget-dependent accuracy and limiting response ratios | [Interval bounds](data/layout_bounds/bounds.json) |
+| pair-separation | Full material box, two substitutions, finite boundaries and at least 34 baseline layers between blocks | [Interval certificate](data/pair_separation/separation.json) |
+| paired-layouts | 512 layers, 13 candidates, five layouts with 78 two-substitution profiles each | [Summary](data/paired_layouts/summary.csv) · [Profiles](data/paired_layouts/profiles.csv) · [Exact fractions](data/paired_layouts/exact.json) |
+| export-figures | Response bands, representative errors, precision windows and margins | [Numerical tables](data/figure_sources/) |
 
-The optional source arguments select actual separate inputs. Four CSV tables contain 5, 5, 57 and 152 rows. The authors prepared final figures in Origin. This command reproduces numerical sources, not Origin formatting or pixel-identical images.
+## What the calculations show
 
-## Data and evidence
+- **Layer revisits.** At 64 layers, compare substitutions at {28, 37} and {32, 33}. When the second material matrix is half the first at the reference point, particles that move right at every step contribute equally to both responses. Including all successful histories raises the smallest common relative error to 2.13431%.
+- **Spacing.** With two substitutions among layers 2 through 63 at the fixed noncommuting material pair, 61 minimum separations and 31 boundary distances define 1,891 subfamilies. At 2% tolerance, 931 of the 961 nonempty subfamilies admit a common estimate and 30 do not. The other 930 are empty.
+- **Candidate layout.** At 512 layers with 13 candidates, a single estimate meets the 2% tolerance for all 78 two-substitution profiles in the regular layout. Moving just the first triple to layers 36, 37 and 45 raises the best common error to 2.15251%. For all four compressed layouts the minimum response occurs at a layer difference of 8. The separate comparison of differences 1 and 9 tests the two distance classes used in the interval calculation.
 
-The data directories are material_box, response_arrangements, precision_windows, center_analysis, short_gap_pair, short_gap_family, algebra and figure_sources. data/input_manifest.json covers packaged calculation dependencies. code_index.csv and data_index.csv identify every source/data file and its purpose. evidence_index.csv maps stable scientific IDs to current manuscript/SI locations, inputs, commands, outputs, coverage and verification type. Manuscript locations are navigational metadata and do not control computation or data identity.
+The numerical results describe transport probabilities and error bounds. The package contains no quantum circuits or runtime benchmarks.
 
-All seven tasks have been executed for this release, including all 242 response profiles, 4,818 grid points and 1,891 short-gap profiles. Center and figure tables were regenerated by interval postprocessing. New calculations agree with the preceding scientific values; new metadata and record-chain hashes identify the present computations. Failed sufficient conditions, empty subsets and sample-only labels are retained.
+## Reading the bounds
 
-The finite short-gap family has 961 nonempty subsets (931 sufficient, 30 insufficient, zero unresolved at 2%) and 930 empty subsets. These fixed-material results are separate from whole-box certificates. Native endpoints and outward decimal enclosures are retained; display values alone are not certificates. See docs/numerical_methods.md for algorithms, fields, sources and limits.
+`layout-bounds` uses logarithmic spacing for at least 100,000 layers. A budget of at most half the candidate layers gives a 1%–20% accuracy window. The two-substitution limits in this task refer to the proportional reference matrices.
 
-## Tests and limits
+`pair-separation` covers finite boundaries and independent changes of up to 0.001 in each matrix entry. It requires exactly two substitutions, at least four candidates and a regular gap of at least 34 baseline layers before any triples are compressed. At the minimum gap the medium must have at least 176 layers. For relative tolerances of 1%–2%, profiles with substitutions in different blocks admit a common estimate. Within compressed triples, the two distance classes (1 and 9) have disjoint acceptable output intervals.
 
-```text
-python -B -m unittest discover -s tests
-```
+## Methods and data integrity
 
-Tests cover numerical invariants, invalid inputs, corruption, completeness and output protection. Release acceptance additionally checks independent extraction into a path containing spaces, fresh dependency installation, actual recomputation and unchanged release hashes.
+- [Numerical methods](docs/numerical_methods.md) describes the model, indexing, error bounds and numerical procedures.
+- The [evidence index](evidence_index.csv) links each result to its inputs, command, outputs and verification method. The [code index](code_index.csv), [data index](data_index.csv) and [input manifest](data/input_manifest.json) list the files and dependencies.
+- [SHA256SUMS.txt](SHA256SUMS.txt) covers every distributed file except itself. The release ZIP has a separate SHA-256 digest. A failed check returns a nonzero exit status.
 
-The package does not implement a quantum material-recovery circuit, a complete certified adjoint evaluator or a Monte Carlo/coherent weighted-history engine. Finite computations do not establish end-to-end quantum speed advantage or arbitrary-transport generalizations. 
+## Citation and license
 
-## License and citation
+Yu Wang. *Transport Response and Material Information* (DPTR), version 3.1.0. [Software citation](CITATION.cff) · [Repository](https://github.com/dianshanqing/dptr-transport-response)
 
-Original code and accompanying original project materials are licensed under the MIT License. Copyright (c) 2026 Yu Wang. See [LICENSE](LICENSE) for the complete terms. Third-party code and dependencies retain their original licenses and copyright notices; see [NOTICE.txt](NOTICE.txt).
-
-Software citation metadata is provided in [CITATION.cff](CITATION.cff): Yu Wang, *Transport Response and Material Information* (DPTR), version 2.0.0. Repository URL, DOI and release date will be added when confirmed.
-
-The root `.gitattributes` sets `* -text` before the first Git commit to preserve frozen file bytes and line endings. Do not format or normalize frozen sources, inputs, numerical data or original computation records. Any later changes to release metadata require an updated `SHA256SUMS.txt` and a new read-only check before packaging.
+Copyright (c) 2026 Yu Wang. Original code and accompanying original materials are distributed under the [MIT License](LICENSE). See [NOTICE.txt](NOTICE.txt) for third-party terms.

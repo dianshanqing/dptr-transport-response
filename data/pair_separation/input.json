@@ -1,0 +1,14 @@
+{
+  "interval_digits": 80,
+  "minimum_gap": 34,
+  "minimum_candidates": 4,
+  "distances": [
+    1,
+    9
+  ],
+  "substitutions": 2,
+  "relative_tolerance": [
+    "0.01",
+    "0.02"
+  ]
+}

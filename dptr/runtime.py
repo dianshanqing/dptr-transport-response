@@ -8,6 +8,8 @@ from . import __version__
 from .paths import PACKAGE_ROOT, sha256, require
 
 TASK_MODULES = {
+    'pair-separation': ('separation', 'pair_separation'),
+    'paired-layouts': ('paired_layouts', 'paired_layouts'),
     'material-box': ('material_box','material_box'),
     'response-arrangements': ('response','response_arrangements'),
     'precision-grid': ('precision','precision_windows'),
@@ -15,16 +17,23 @@ TASK_MODULES = {
     'short-gap-pair': ('short_gap_pair','short_gap_pair'),
     'short-gap-family': ('short_gap_family','short_gap_family'),
     'algebra': ('algebra','algebra'),
+    'transport-controls': ('controls','transport_controls'),
+    'layout-bounds': ('bounds','layout_bounds'),
 }
 
 INPUTS = {
+    'pair-separation': ['data/pair_separation/input.json', 'data/material_box/input.json',
+                        'data/material_box/thresholds.json'],
+    'paired-layouts': ['data/paired_layouts/input.json'],
     'material-box':['data/material_box/input.json','data/material_box/thresholds.json'],
     'response-arrangements':['data/response_arrangements/input.json'],
     'precision-grid':['data/precision_windows/input.json'],
-    'center-analysis':['data/response_arrangements/arrangements.json','data/figure_sources/figure1b_errors.csv'],
+    'center-analysis':['data/response_arrangements/arrangements.json','data/figure_sources/representative_errors.csv'],
     'short-gap-pair':['data/short_gap_pair/input.json'],
     'short-gap-family':['data/short_gap_family/input.json'],
     'algebra':['data/algebra/input.json'],
+    'transport-controls':['data/transport_controls/input.json'],
+    'layout-bounds':['data/layout_bounds/input.json'],
     'figure-sources':['data/response_arrangements/arrangements.json','data/precision_windows/precision_grid.csv'],
 }
 

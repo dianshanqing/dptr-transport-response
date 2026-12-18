@@ -11,12 +11,6 @@ import mpmath as mp
 
 class MaterialTests(unittest.TestCase):
     def setUp(self):
-        try:
-            spec = importlib.util.find_spec('dptr.material')
-        except ModuleNotFoundError:
-            spec = None
-        self.assertIsNotNone(spec,
-                             'The reusable material kernel must exist')
         self.material = importlib.import_module('dptr.material')
 
     def test_matrix_inverse_and_singular_boundary(self):
@@ -49,9 +43,7 @@ class MaterialTests(unittest.TestCase):
     def test_reproduction_readonly_check_corruption_and_overwrite(self):
         self.assertIsNotNone(importlib.util.find_spec('dptr.material_box'))
         box = importlib.import_module('dptr.material_box')
-        root = Path(__file__).resolve().parents[1] / 'outputs'
-        root.mkdir(exist_ok=True)
-        with tempfile.TemporaryDirectory(prefix='material-test-', dir=root) as temp:
+        with tempfile.TemporaryDirectory(prefix='material-test-') as temp:
             out = Path(temp)
             report = box.reproduce(out)
             self.assertEqual((report['metrics'], report['checks'], report['threshold_cells']), (20,153,18))

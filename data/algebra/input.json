@@ -112,5 +112,5 @@
     "left_right_probability": "1/2",
     "source_index_zero_based": 0
   },
-  "scope": "Finite rational consistency checks, not an asymptotic proof or certified adjoint construction."
+  "scope": "Four finite chains and twelve two-group cases with rational transition probabilities."
 }

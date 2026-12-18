@@ -1,7 +1,14 @@
 {
-  "scope": "Only actual packaged scientific inputs and saved-data dependencies of the published tasks",
-  "version": "2.0.0",
+  "version": "3.1.0",
   "task_inputs": {
+    "pair-separation": [
+      "data/pair_separation/input.json",
+      "data/material_box/input.json",
+      "data/material_box/thresholds.json"
+    ],
+    "paired-layouts": [
+      "data/paired_layouts/input.json"
+    ],
     "material-box": [
       "data/material_box/input.json",
       "data/material_box/thresholds.json"
@@ -14,7 +21,7 @@
     ],
     "center-analysis": [
       "data/response_arrangements/arrangements.json",
-      "data/figure_sources/figure1b_errors.csv"
+      "data/figure_sources/representative_errors.csv"
     ],
     "short-gap-pair": [
       "data/short_gap_pair/input.json"
@@ -25,21 +32,31 @@
     "algebra": [
       "data/algebra/input.json"
     ],
+    "transport-controls": [
+      "data/transport_controls/input.json"
+    ],
+    "layout-bounds": [
+      "data/layout_bounds/input.json"
+    ],
     "figure-sources": [
       "data/response_arrangements/arrangements.json",
       "data/precision_windows/precision_grid.csv"
     ]
   },
   "files": {
-    "data/algebra/input.json": "98a2dd20aad8883a93904edb04724b6cd5673c1f2c00b09dafff98b3ed751f98",
-    "data/figure_sources/figure1b_errors.csv": "d5535c6b99a35453b35a9e5df88ea355280e57d23314d0e51d424d0e45681bfe",
+    "data/algebra/input.json": "54c839691ba235dd64813b1695af90cc115d26eae01e32917c4a00410e4a190d",
+    "data/figure_sources/representative_errors.csv": "d5535c6b99a35453b35a9e5df88ea355280e57d23314d0e51d424d0e45681bfe",
+    "data/layout_bounds/input.json": "f6d7f16711eb5695ae5223c5680bb5bf27258f64991078e094812369dbd644f8",
     "data/material_box/input.json": "a819b079dd3720977c1b68dd501ba93a4af6e1fbd345796666d8e4835e82ae06",
-    "data/material_box/thresholds.json": "c8e74c9cd083d873b47cb19e7b0223a5de08199894f1b66cda545c85c58e72e9",
+    "data/material_box/thresholds.json": "72ec0234120f9e63ac5b6bb1ddfe401edfb7744e816eedeaac12e49ba41c7eec",
+    "data/pair_separation/input.json": "7042bc914ff59f4fa4f73172ee0c2d0ea70f80da080027c1f2d7d92b5c2c3d70",
+    "data/paired_layouts/input.json": "bd2beebc0d528fe2d515f3f3eb9ba6484bfeccef0077122efce9bd8eca593880",
     "data/precision_windows/input.json": "58ed90e54b310665fe03e16cdf042231ca683432969c9ab2327020aa6d4d3d77",
     "data/precision_windows/precision_grid.csv": "6b9ea821e2efab609aee6bdfbb26c28b59592fa11720a808f0044631a21228ac",
-    "data/response_arrangements/arrangements.json": "734e7674e92c973da214e9fc35ae6ebaff70be440c73efd36d9e06ce6dc1ec39",
-    "data/response_arrangements/input.json": "b5dcc9a3df7f3e861736e8ac95ff829dc6f355af09f12eac51dbd2dc4fe87c34",
-    "data/short_gap_family/input.json": "bf62accce68b1b0421ae99823ca62c1215adfd1cdb7afe03dbfba94a8c981e20",
-    "data/short_gap_pair/input.json": "33d3fbaf009494180689d7ae760c78d9879618a8f8417cb7814943dd85a5b10f"
+    "data/response_arrangements/arrangements.json": "c0338651ca55354dd5c4f41fcd6a41f7108aefefe5553b6a7b1b36aed26ba6d5",
+    "data/response_arrangements/input.json": "40712e59c0ad37dc4ef4404cac02772f51edc25f64c9d4532f29b64b618cdc58",
+    "data/short_gap_family/input.json": "afc79a1dcf6bf6beed5cda91489b3fd4231b0f57ec849160549e0183e18b31c9",
+    "data/short_gap_pair/input.json": "bcdae39192732fd492462d11bf18d2f4fca335cb10d395be73a5d7596fb17d5e",
+    "data/transport_controls/input.json": "87e4ab49b264fbaa2d0d2cb9e6667051a7d22f0500ec4cedda6ca64aac0d65dc"
   }
 }

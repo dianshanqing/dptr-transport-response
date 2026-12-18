@@ -1,0 +1,24 @@
+{
+  "reference_matrix": [
+    [
+      "0.6",
+      "0.15"
+    ],
+    [
+      "0.05",
+      "0.45"
+    ]
+  ],
+  "substitution_scale": "0.5",
+  "box_radius": "0.001",
+  "gap_offsets": [
+    1,
+    9
+  ],
+  "pair_tolerance": "0.02",
+  "min_layers": 100000,
+  "budget_fraction": "0.5",
+  "min_tolerance": "0.01",
+  "max_tolerance": "0.20",
+  "interval_digits": 80
+}

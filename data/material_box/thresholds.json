@@ -1,6 +1,5 @@
 {
-  "source": "Supporting_Information.pdf, page 7, Table S1",
-  "note": "Current author PDF read directly; manuscript is not a runtime dependency.",
+  "description": "Conservative bounds for the numerator and denominator representations, in that order.",
   "rows": [
     {
       "metrics": [

@@ -1,15 +1,15 @@
 {
   "schema": "short-gap-provenance-v2",
-  "computation": "genuinely regenerated",
-  "input_sha256": "33d3fbaf009494180689d7ae760c78d9879618a8f8417cb7814943dd85a5b10f",
+  "computation": "exact rational and interval block elimination",
+  "input_sha256": "bcdae39192732fd492462d11bf18d2f4fca335cb10d395be73a5d7596fb17d5e",
   "source_hashes": {
-    "dptr/short_gap_pair.py": "0fd1a6a03c1d0e33d2efafc5757dc96bf40f3b4316b071c93319bc985d4391f0",
-    "dptr/response.py": "4c1035f2d12f2a8b044c772ad2123564ed78644ab4489824c5a9f06197a2f85c",
-    "dptr/material.py": "ca1140b395ec01e150dad230fd2787d19b390396b8614063a56b6ae5f5c3d32c"
+    "dptr/short_gap_pair.py": "408c3cacd81472ddc0bba609fdb3faeaecabc2b97edbcd13dc1076bfaa021f0c",
+    "dptr/response.py": "c7a448749ee5a22904356762be07d17fdb4ec0fafc33af704fbecb87db6b9d81",
+    "dptr/material.py": "3afb33e5470df61de26240f10ad9bdd79cb33e40b560cede053eafa16fbfbfd5"
   },
   "runtime": {
     "python": "3.13.9",
     "mpmath": "1.3.0"
   },
-  "started_utc": "2026-11-02T03:12:56.719836+00:00"
+  "started_utc": "2026-12-18T03:39:20.059772+00:00"
 }

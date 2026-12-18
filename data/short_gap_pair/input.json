@@ -51,5 +51,5 @@
     "interval_dps": 60,
     "log_width_limit": "1e-30"
   },
-  "scope": "fixed material point and two specified profiles; no full-box or query-order claim"
+  "scope": "Two specified 64-layer profiles with fixed noncommuting material matrices."
 }

@@ -6,7 +6,6 @@ from unittest.mock import patch
 from pathlib import Path
 
 from dptr import response, precision, center, figures
-from dptr.paths import PACKAGE_ROOT
 
 
 class ResponseTests(unittest.TestCase):
@@ -51,9 +50,7 @@ class ResponseTests(unittest.TestCase):
             precision._check_native(record)
 
     def test_changed_fixed_inputs_rejected(self):
-        temporary_root = PACKAGE_ROOT / 'outputs'
-        temporary_root.mkdir(exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=temporary_root) as folder:
+        with tempfile.TemporaryDirectory() as folder:
             path = Path(folder)
             for module in (response, precision):
                 inputs = module.default_input()
@@ -70,9 +67,7 @@ class ResponseTests(unittest.TestCase):
         self.assertIn('PASS', center.self_test())
 
     def test_missing_data_and_existing_output(self):
-        temporary_root = PACKAGE_ROOT / 'outputs'
-        temporary_root.mkdir(exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=temporary_root) as folder:
+        with tempfile.TemporaryDirectory() as folder:
             path = Path(folder)
             for module in (response, precision, center, figures):
                 with self.assertRaises(FileNotFoundError):

@@ -211,8 +211,8 @@
     "interval_dps": 60,
     "interval_binary_precision_bits": 203,
     "endpoint_export": "Exact native dyadics with outward 70-significant-digit decimal bounds",
-    "arithmetic": "mpmath interval arithmetic; no formal library-verification claim",
-    "table_source": "Supporting_Information.pdf, page 7, Table S1; all 18 cells independently transcribed and verified",
+    "arithmetic": "mpmath interval arithmetic",
+    "table_source": "data/material_box/thresholds.json",
     "result_origin": "recomputed with dptr.material and dptr.material_box",
     "result": "PASS"
   },
@@ -581,7 +581,7 @@
   "checks": [
     {
       "name": "original_001_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.5989999999999999999999999999999999999999999999999999999999998606044577",
@@ -611,7 +611,7 @@
     },
     {
       "name": "original_002_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.1489999999999999999999999999999999999999999999999999999999999656178405",
@@ -641,7 +641,7 @@
     },
     {
       "name": "original_003_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.04899999999999999999999999999999999999999999999999999999999999381587856",
@@ -671,7 +671,7 @@
     },
     {
       "name": "original_004_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.4489999999999999999999999999999999999999999999999999999999999539496869",
@@ -701,7 +701,7 @@
     },
     {
       "name": "original_005_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.7479999999999999999999999999999999999999999999999999999999997678815301",
@@ -731,7 +731,7 @@
     },
     {
       "name": "original_006_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.4979999999999999999999999999999999999999999999999999999999999234569120",
@@ -761,7 +761,7 @@
     },
     {
       "name": "original_007_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2612499999999999999999999999999999999999999999999999999999998568706486",
@@ -791,7 +791,7 @@
     },
     {
       "name": "original_008_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2989999999999999999999999999999999999999999999999999999999999306133796",
@@ -821,7 +821,7 @@
     },
     {
       "name": "original_009_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.07399999999999999999999999999999999999999999999999999999999998312007105",
@@ -851,7 +851,7 @@
     },
     {
       "name": "original_010_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.02399999999999999999999999999999999999999999999999999999999999721909004",
@@ -881,7 +881,7 @@
     },
     {
       "name": "original_011_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2239999999999999999999999999999999999999999999999999999999999772859942",
@@ -911,7 +911,7 @@
     },
     {
       "name": "original_012_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.3729999999999999999999999999999999999999999999999999999999998845630665",
@@ -941,7 +941,7 @@
     },
     {
       "name": "original_013_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2479999999999999999999999999999999999999999999999999999999999623507575",
@@ -971,7 +971,7 @@
     },
     {
       "name": "original_014_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.06499999999999999999999999999999999999999999999999999999999996927386206",
@@ -1001,7 +1001,7 @@
     },
     {
       "name": "original_015_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2979999999999999999999999999999999999999999999999999999999998145541447",
@@ -1031,7 +1031,7 @@
     },
     {
       "name": "original_016_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.07299999999999999999999999999999999999999999999999999999999995457198847",
@@ -1061,7 +1061,7 @@
     },
     {
       "name": "original_017_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.02299999999999999999999999999999999999999999999999999999999999054879554",
@@ -1091,7 +1091,7 @@
     },
     {
       "name": "original_018_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.2229999999999999999999999999999999999999999999999999999999999195675275",
@@ -1121,7 +1121,7 @@
     },
     {
       "name": "inverse_determinant_1",
-      "location": "inverse2 division denominator; SI Note 1.5",
+      "location": "Determinant in the two-by-two inverse",
       "group": "support",
       "interval": {
         "lower": "0.06499999999999999999999999999999999999999999999999999999999996927386206",
@@ -1151,7 +1151,7 @@
     },
     {
       "name": "inverse_determinant_2",
-      "location": "inverse2 division denominator; SI Note 1.5",
+      "location": "Determinant in the two-by-two inverse",
       "group": "support",
       "interval": {
         "lower": "0.06499999999999999999999999999999999999999999999999999999999996927386206",
@@ -1181,7 +1181,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_1",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.313675310968876098842865400731418200627201202409562812149398539449305",
@@ -1211,7 +1211,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_2",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.858933446265713226249957563321187565160095613400895578098311407144027",
@@ -1241,7 +1241,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_3",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.858933446265713226249957563321187565160095613400895578098311718294791",
@@ -1271,7 +1271,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_4",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.169115447718052295110163253626958488136830973982019773432405507261255",
@@ -1301,7 +1301,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_5",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "2.076097917668683116901822882314220253363040796675661871824132708747560",
@@ -1331,7 +1331,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_6",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "2.076097917668683116901822882314220253363040796675661871824133019898324",
@@ -1361,7 +1361,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_7",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.603376711827435069328553932148375820167085742417102799081489762554377",
@@ -1391,7 +1391,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_8",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.138703844923070611843635450241681571886900907466159290458670473675058",
@@ -1421,7 +1421,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_9",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.178379680122987798398900653531849582693797958413260310801975273259249",
@@ -1451,7 +1451,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_10",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "6.216119650122035438378846575450699691193376170135220557243539280829860",
@@ -1481,7 +1481,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_11",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "5.057067115057058863142147002875609760758311576035403030859754478743894",
@@ -1511,7 +1511,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_12",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "2",
@@ -1541,7 +1541,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_13",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1",
@@ -1571,7 +1571,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_14",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1.356298322617558720679860728518112924401416678153378694712291519641525",
@@ -1601,7 +1601,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_15",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "22.19561748828944142278704721004247133710213511040271504238517924694315",
@@ -1631,7 +1631,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_16",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "23.21885903085009832914079752952277044187056407600490375132829838917166",
@@ -1661,7 +1661,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_17",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1",
@@ -1691,7 +1691,7 @@
     },
     {
       "name": "frobenius_sqrt_domain_18",
-      "location": "frobenius square-root domain; SI Note 1.5",
+      "location": "Frobenius norm square-root domain",
       "group": "support",
       "interval": {
         "lower": "1",
@@ -1721,7 +1721,7 @@
     },
     {
       "name": "original_019_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.491443754271407271586004425773110864354313418182923639093480715704441",
@@ -1751,7 +1751,7 @@
     },
     {
       "name": "original_020_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.071208350878075525607495211946704028289846127149806233457723237185516",
@@ -1781,7 +1781,7 @@
     },
     {
       "name": "original_021_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
@@ -1811,7 +1811,7 @@
     },
     {
       "name": "original_021_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
@@ -1841,7 +1841,7 @@
     },
     {
       "name": "original_022_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -1871,7 +1871,7 @@
     },
     {
       "name": "original_022_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -1901,7 +1901,7 @@
     },
     {
       "name": "original_023_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.3255525312980995054650985323269947358560039005375504321739691989866067",
@@ -1931,7 +1931,7 @@
     },
     {
       "name": "original_023_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.3255525312980995054650985323269947358560039005375504321739691989866067",
@@ -1961,7 +1961,7 @@
     },
     {
       "name": "original_024_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.5866686520808830907395382233356312829840041862521931395659177392905320",
@@ -1991,7 +1991,7 @@
     },
     {
       "name": "original_025_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.1294109866697973765811156690380685694364878549299116779154259265942348",
@@ -2021,7 +2021,7 @@
     },
     {
       "name": "original_026_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "3.873010948833780627682744122286715146649174843329144516356536434348762",
@@ -2051,7 +2051,7 @@
     },
     {
       "name": "original_027_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "6.296336359314114543075363979503471855694735396780015374457048530953046",
@@ -2081,7 +2081,7 @@
     },
     {
       "name": "original_028_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "2.493214722024967395162489980802684303076742201300769145744406894155149",
@@ -2111,7 +2111,7 @@
     },
     {
       "name": "original_029_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "2.248792368151639486335884004800971249329278203566040599998932968185622",
@@ -2141,7 +2141,7 @@
     },
     {
       "name": "original_030_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.9486109755585608703495430917868130726835001396130337312250978553283758",
@@ -2171,7 +2171,7 @@
     },
     {
       "name": "original_031_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.8483311503517694869322094060412524170335644708637166607185680539468356",
@@ -2201,7 +2201,7 @@
     },
     {
       "name": "original_032_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "4.711222504646691108432610532919617852884842960154568736515818547835108",
@@ -2231,7 +2231,7 @@
     },
     {
       "name": "original_033_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "4.818595130414060667197967231312329063133876588727017458447881732572080",
@@ -2261,7 +2261,7 @@
     },
     {
       "name": "original_034_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.8610104540514923964050363231461407172118467617297091962164601532736982",
@@ -2291,7 +2291,7 @@
     },
     {
       "name": "original_035_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.6773160899897829345494610649321421701343432722862841898132670999908602",
@@ -2321,7 +2321,7 @@
     },
     {
       "name": "original_036_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.017234002746600758818866353774912729089155936361403751801960495461496",
@@ -2351,7 +2351,7 @@
     },
     {
       "name": "original_036_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.017234002746600758818866353774912729089155936361403751801960495461496",
@@ -2381,7 +2381,7 @@
     },
     {
       "name": "original_037_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "1.457765825208791326435317996087302871938575886899023134984364033002171",
@@ -2411,7 +2411,7 @@
     },
     {
       "name": "original_038_lower",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "5.798408776341121428795828391621341311071549578710704284049621016086490",
@@ -2441,7 +2441,7 @@
     },
     {
       "name": "original_039_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.01707613676019060488787365112728330192876959847379133258355256361925102",
@@ -2471,7 +2471,7 @@
     },
     {
       "name": "original_040_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.000001633419557885825687389493040273076612855451719236926097565826776818864",
@@ -2501,7 +2501,7 @@
     },
     {
       "name": "original_041_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.000002579083512451303716930778484641699915034923767216199101419726083653534",
@@ -2531,7 +2531,7 @@
     },
     {
       "name": "original_042_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.000001960103469462990824867391648327691935426542063084311317078991835446145",
@@ -2561,7 +2561,7 @@
     },
     {
       "name": "original_043_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "5.776334398517178803927881949486376266583502605809146874304358744892425E-21467",
@@ -2591,7 +2591,7 @@
     },
     {
       "name": "original_044_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "4.834555571915140332192291811145897161523199999999999999999988922071675E-28",
@@ -2621,7 +2621,7 @@
     },
     {
       "name": "original_045_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "9.277120151512836853666289691658343201841816216216216216216192852701553E-28",
@@ -2651,7 +2651,7 @@
     },
     {
       "name": "original_046_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "7.251833357872710498288437716718845742284799999999999999999983383107512E-28",
@@ -2681,7 +2681,7 @@
     },
     {
       "name": "original_047_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "7.633945758854909750596515702681380693706128173442450112267771053770778E-85387",
@@ -2711,7 +2711,7 @@
     },
     {
       "name": "original_048_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.009415232929445571357774926420377599999999999999999999999999998206973074",
@@ -2741,7 +2741,7 @@
     },
     {
       "name": "original_049_upper",
-      "location": "SI Notes 1.1, 1.5–1.8, 3",
+      "location": "Material and response interval bounds",
       "group": "core_runtime_comparison",
       "interval": {
         "lower": "0.03923013720602321399072886008490666666666666666666666666666665595456735",
@@ -2771,7 +2771,7 @@
     },
     {
       "name": "eigen_discriminant_positive",
-      "location": "spectral_data sqrt; SI Note 1.4",
+      "location": "Material eigenvalue discriminant",
       "group": "support",
       "interval": {
         "lower": "0.05110799999999999999999999999999999999999999999999999999999992342859736",
@@ -2801,7 +2801,7 @@
     },
     {
       "name": "eigen_projector_denominator",
-      "location": "spectral_data projectors; SI Notes 1.4-1.5",
+      "location": "Material spectral projector denominator",
       "group": "support",
       "interval": {
         "lower": "0.2260707853748466986999004592163159060519473512950573265760393710743824",
@@ -2831,7 +2831,7 @@
     },
     {
       "name": "beta_plus_positive",
-      "location": "transfer roots denominator; SI Note 1.4",
+      "location": "Transfer root denominator",
       "group": "support",
       "interval": {
         "lower": "0.6370353926874233493499502296081579530259736756475286632880195733673408",
@@ -2861,7 +2861,7 @@
     },
     {
       "name": "beta_plus_below_one",
-      "location": "transfer roots real domain; SI Note 1.4",
+      "location": "Real transfer root domain",
       "group": "support",
       "interval": {
         "lower": "0.6370353926874233493499502296081579530259736756475286632880195733673408",
@@ -2951,7 +2951,7 @@
     },
     {
       "name": "unstable_projector_denominator_plus",
-      "location": "tau-q; SI Note 1.5",
+      "location": "Unstable transfer root gap tau-q",
       "group": "support",
       "interval": {
         "lower": "2.387915361330466500476449520640618633087945795293900147408773665599544",
@@ -2981,7 +2981,7 @@
     },
     {
       "name": "stable_projector_denominator_plus",
-      "location": "q-tau; SI Note 1.5",
+      "location": "Stable transfer root gap q-tau",
       "group": "support",
       "interval": {
         "lower": "-2.420068216256552026384444536991334369785883634691338418733623197721535",
@@ -3011,7 +3011,7 @@
     },
     {
       "name": "beta_minus_positive",
-      "location": "transfer roots denominator; SI Note 1.4",
+      "location": "Transfer root denominator",
       "group": "support",
       "interval": {
         "lower": "0.4079095180473437779431453877068486101981486574440440915426876521613805",
@@ -3041,7 +3041,7 @@
     },
     {
       "name": "beta_minus_below_one",
-      "location": "transfer roots real domain; SI Note 1.4",
+      "location": "Real transfer root domain",
       "group": "support",
       "interval": {
         "lower": "0.4079095180473437779431453877068486101981486574440440915426876521613805",
@@ -3131,7 +3131,7 @@
     },
     {
       "name": "unstable_projector_denominator_minus",
-      "location": "tau-q; SI Note 1.5",
+      "location": "Unstable transfer root gap tau-q",
       "group": "support",
       "interval": {
         "lower": "4.410775441971587528855989682090728569241669243200752412989234106557310",
@@ -3161,7 +3161,7 @@
     },
     {
       "name": "stable_projector_denominator_minus",
-      "location": "q-tau; SI Note 1.5",
+      "location": "Stable transfer root gap q-tau",
       "group": "support",
       "interval": {
         "lower": "-4.476592562764684381603893596871129085281977107346617620293424417738571",
@@ -3191,7 +3191,7 @@
     },
     {
       "name": "root_separation_tau_minus_minus_tau_plus",
-      "location": "SI Note 1.4: tau_->tau_+>1>q_+>q_->0",
+      "location": "Transfer roots tau_->tau_+>1>q_+>q_->0",
       "group": "support",
       "interval": {
         "lower": "1.847097140638254700641100672964589069510384031173398609231248538899606",
@@ -3221,7 +3221,7 @@
     },
     {
       "name": "root_separation_tau_plus_minus_one",
-      "location": "SI Note 1.4: tau_->tau_+>1>q_+>q_->0",
+      "location": "Transfer roots tau_->tau_+>1>q_+>q_->0",
       "group": "support",
       "interval": {
         "lower": "1.751370581350052637633866034439316646352021778699097276173574250834349",
@@ -3251,7 +3251,7 @@
     },
     {
       "name": "root_separation_one_minus_q_plus",
-      "location": "SI Note 1.4: tau_->tau_+>1>q_+>q_->0",
+      "location": "Transfer roots tau_->tau_+>1>q_+>q_->0",
       "group": "support",
       "interval": {
         "lower": "0.6365447799804138628425834862013019867359240165948028712351994147651957",
@@ -3281,7 +3281,7 @@
     },
     {
       "name": "root_separation_q_plus_minus_q_minus",
-      "location": "SI Note 1.4: tau_->tau_+>1>q_+>q_->0",
+      "location": "Transfer roots tau_->tau_+>1>q_+>q_->0",
       "group": "support",
       "interval": {
         "lower": "0.1436100850767808018304444721348051299454015773360153850243620782323294",
@@ -3311,7 +3311,7 @@
     },
     {
       "name": "root_separation_q_minus",
-      "location": "SI Note 1.4: tau_->tau_+>1>q_+>q_->0",
+      "location": "Transfer roots tau_->tau_+>1>q_+>q_->0",
       "group": "support",
       "interval": {
         "lower": "0.2132277840206513942246316729226229257210172087231611436153187493348769",
@@ -3341,7 +3341,7 @@
     },
     {
       "name": "lambda_N_positive",
-      "location": "SI Notes 1.4-1.5: normalization denominator",
+      "location": "Normalization denominator",
       "group": "support",
       "interval": {
         "lower": "4.626902742594149041825598581901365834554611087776938691718203625667927",
@@ -3371,7 +3371,7 @@
     },
     {
       "name": "lambda_D_positive",
-      "location": "SI Notes 1.4-1.5: normalization denominator",
+      "location": "Normalization denominator",
       "group": "support",
       "interval": {
         "lower": "12.73032408874141680552874105700536259923042949147392754766339792771794",
@@ -3401,7 +3401,7 @@
     },
     {
       "name": "r_denominator_nu_D_positive",
-      "location": "SI Notes 1.4-1.5: normalization denominator",
+      "location": "Normalization denominator",
       "group": "support",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -3431,7 +3431,7 @@
     },
     {
       "name": "projected_endpoint_norm_N",
-      "location": "SI Note 1.5: ||Pi_sigma v_sigma||_2",
+      "location": "Endpoint projection ||Pi_sigma v_sigma||_2",
       "group": "support",
       "interval": {
         "lower": "1.085531980239637066400141767329131854927051018970563592812723553487351",
@@ -3461,7 +3461,7 @@
     },
     {
       "name": "boundary_coefficient_N",
-      "location": "SI Note 1.5: c_sigma=u^T Pi v",
+      "location": "Boundary coefficient c_sigma=u^T Pi v",
       "group": "support",
       "interval": {
         "lower": "1.491443754271407271586004425773110864354313418182923639093480715704441",
@@ -3491,7 +3491,7 @@
     },
     {
       "name": "left_endpoint_N",
-      "location": "SI Note 1.5: u^T psi=c/||Pi v||",
+      "location": "Left projection u^T psi=c/||Pi v||",
       "group": "support",
       "interval": {
         "lower": "1.265238195746024747051218595156948155445700078925218789992981328644783",
@@ -3524,7 +3524,7 @@
     },
     {
       "name": "right_endpoint_N",
-      "location": "SI Note 1.5: ell^T v=||Pi v||",
+      "location": "Right projection ell^T v=||Pi v||",
       "group": "support",
       "interval": {
         "lower": "1.085531980239637066400141767329131854927051018970563592812723553487351",
@@ -3556,7 +3556,7 @@
     },
     {
       "name": "main_coefficient_N",
-      "location": "SI Note 1.5: nu_sigma",
+      "location": "Substitution coefficient nu_sigma",
       "group": "support",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
@@ -3586,7 +3586,7 @@
     },
     {
       "name": "ratio_N_positive",
-      "location": "SI Note 1.6: 0<zeta_sigma<1",
+      "location": "Subdominant ratio 0<zeta_sigma<1",
       "group": "support",
       "interval": {
         "lower": "0.5866686520808830907395382233356312829840041862521931395659177392905320",
@@ -3616,7 +3616,7 @@
     },
     {
       "name": "ratio_N_below_one",
-      "location": "SI Note 1.6: 0<zeta_sigma<1",
+      "location": "Subdominant ratio 0<zeta_sigma<1",
       "group": "support",
       "interval": {
         "lower": "0.5866686520808830907395382233356312829840041862521931395659177392905320",
@@ -3646,7 +3646,7 @@
     },
     {
       "name": "projected_endpoint_norm_D",
-      "location": "SI Note 1.5: ||Pi_sigma v_sigma||_2",
+      "location": "Endpoint projection ||Pi_sigma v_sigma||_2",
       "group": "support",
       "interval": {
         "lower": "1.164602216474603280531029169288176141114150763361354726605934827005822",
@@ -3676,7 +3676,7 @@
     },
     {
       "name": "boundary_coefficient_D",
-      "location": "SI Note 1.5: c_sigma=u^T Pi v",
+      "location": "Boundary coefficient c_sigma=u^T Pi v",
       "group": "support",
       "interval": {
         "lower": "1.071208350878075525607495211946704028289846127149806233457723237185516",
@@ -3706,7 +3706,7 @@
     },
     {
       "name": "left_endpoint_D",
-      "location": "SI Note 1.5: u^T psi=c/||Pi v||",
+      "location": "Left projection u^T psi=c/||Pi v||",
       "group": "support",
       "interval": {
         "lower": "0.7255466517811415758970783572890175815795584285554037931236803954586210",
@@ -3739,7 +3739,7 @@
     },
     {
       "name": "right_endpoint_D",
-      "location": "SI Note 1.5: ell^T v=||Pi v||",
+      "location": "Right projection ell^T v=||Pi v||",
       "group": "support",
       "interval": {
         "lower": "1.164602216474603280531029169288176141114150763361354726605934827005822",
@@ -3771,7 +3771,7 @@
     },
     {
       "name": "main_coefficient_D",
-      "location": "SI Note 1.5: nu_sigma",
+      "location": "Substitution coefficient nu_sigma",
       "group": "support",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -3801,7 +3801,7 @@
     },
     {
       "name": "ratio_D_positive",
-      "location": "SI Note 1.6: 0<zeta_sigma<1",
+      "location": "Subdominant ratio 0<zeta_sigma<1",
       "group": "support",
       "interval": {
         "lower": "0.1294109866697973765811156690380685694364878549299116779154259265942348",
@@ -3831,7 +3831,7 @@
     },
     {
       "name": "ratio_D_below_one",
-      "location": "SI Note 1.6: 0<zeta_sigma<1",
+      "location": "Subdominant ratio 0<zeta_sigma<1",
       "group": "support",
       "interval": {
         "lower": "0.1294109866697973765811156690380685694364878549299116779154259265942348",
@@ -3861,7 +3861,7 @@
     },
     {
       "name": "threshold_row1_N",
-      "location": "Table S1, data row 1, column 2; SI Note 1.5",
+      "location": "Threshold row 1, metric c_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "1.491443754271407271586004425773110864354313418182923639093480715704441",
@@ -3891,7 +3891,7 @@
     },
     {
       "name": "threshold_row1_D",
-      "location": "Table S1, data row 1, column 3; SI Note 1.5",
+      "location": "Threshold row 1, metric c_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "1.071208350878075525607495211946704028289846127149806233457723237185516",
@@ -3921,7 +3921,7 @@
     },
     {
       "name": "threshold_row2_N",
-      "location": "Table S1, data row 2, column 2; SI Note 1.5",
+      "location": "Threshold row 2, metric n",
       "group": "declared_thresholds",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
@@ -3951,7 +3951,7 @@
     },
     {
       "name": "threshold_row2_D",
-      "location": "Table S1, data row 2, column 3; SI Note 1.5",
+      "location": "Threshold row 2, metric d",
       "group": "declared_thresholds",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -3981,7 +3981,7 @@
     },
     {
       "name": "threshold_row3_N",
-      "location": "Table S1, data row 3, column 2; SI Note 1.5",
+      "location": "Threshold row 3, metric n",
       "group": "declared_thresholds",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
@@ -4011,7 +4011,7 @@
     },
     {
       "name": "threshold_row3_D",
-      "location": "Table S1, data row 3, column 3; SI Note 1.5",
+      "location": "Threshold row 3, metric d",
       "group": "declared_thresholds",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
@@ -4041,7 +4041,7 @@
     },
     {
       "name": "threshold_row4_N",
-      "location": "Table S1, data row 4, column 2; SI Note 1.5",
+      "location": "Threshold row 4, metric power_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "3.873010948833780627682744122286715146649174843329144516356536434348762",
@@ -4071,7 +4071,7 @@
     },
     {
       "name": "threshold_row4_D",
-      "location": "Table S1, data row 4, column 3; SI Note 1.5",
+      "location": "Threshold row 4, metric power_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "6.296336359314114543075363979503471855694735396780015374457048530953046",
@@ -4101,7 +4101,7 @@
     },
     {
       "name": "threshold_row5_N",
-      "location": "Table S1, data row 5, column 2; SI Note 1.5",
+      "location": "Threshold row 5, metric zeta_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.5866686520808830907395382233356312829840041862521931395659177392905320",
@@ -4131,7 +4131,7 @@
     },
     {
       "name": "threshold_row5_D",
-      "location": "Table S1, data row 5, column 3; SI Note 1.5",
+      "location": "Threshold row 5, metric zeta_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.1294109866697973765811156690380685694364878549299116779154259265942348",
@@ -4161,7 +4161,7 @@
     },
     {
       "name": "threshold_row6_N",
-      "location": "Table S1, data row 6, column 2; SI Note 1.5",
+      "location": "Threshold row 6, metric K_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "2.493214722024967395162489980802684303076742201300769145744406894155149",
@@ -4191,7 +4191,7 @@
     },
     {
       "name": "threshold_row6_D",
-      "location": "Table S1, data row 6, column 3; SI Note 1.5",
+      "location": "Threshold row 6, metric K_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "4.711222504646691108432610532919617852884842960154568736515818547835108",
@@ -4221,7 +4221,7 @@
     },
     {
       "name": "threshold_row7_N",
-      "location": "Table S1, data row 7, column 2; SI Note 1.5",
+      "location": "Threshold row 7, metric Kl_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "2.248792368151639486335884004800971249329278203566040599998932968185622",
@@ -4251,7 +4251,7 @@
     },
     {
       "name": "threshold_row7_D",
-      "location": "Table S1, data row 7, column 3; SI Note 1.5",
+      "location": "Threshold row 7, metric Kl_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "4.818595130414060667197967231312329063133876588727017458447881732572080",
@@ -4281,7 +4281,7 @@
     },
     {
       "name": "threshold_row8_N",
-      "location": "Table S1, data row 8, column 2; SI Note 1.5",
+      "location": "Threshold row 8, metric Cu_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.9486109755585608703495430917868130726835001396130337312250978553283758",
@@ -4311,7 +4311,7 @@
     },
     {
       "name": "threshold_row8_D",
-      "location": "Table S1, data row 8, column 3; SI Note 1.5",
+      "location": "Threshold row 8, metric Cu_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.8610104540514923964050363231461407172118467617297091962164601532736982",
@@ -4341,7 +4341,7 @@
     },
     {
       "name": "threshold_row9_N",
-      "location": "Table S1, data row 9, column 2; SI Note 1.5",
+      "location": "Threshold row 9, metric Cv_N",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.8483311503517694869322094060412524170335644708637166607185680539468356",
@@ -4371,7 +4371,7 @@
     },
     {
       "name": "threshold_row9_D",
-      "location": "Table S1, data row 9, column 3; SI Note 1.5",
+      "location": "Threshold row 9, metric Cv_D",
       "group": "declared_thresholds",
       "interval": {
         "lower": "0.6773160899897829345494610649321421701343432722862841898132670999908602",
@@ -4400,9 +4400,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_beta_plus_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_beta_plus_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.6370353926874233493499502296081579530259736756475286632880195733673408",
         "upper": "0.6420904819526562220568546122931513898018513425559559084573123945112341",
@@ -4430,9 +4430,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_beta_plus_upper",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_beta_plus_upper",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.6370353926874233493499502296081579530259736756475286632880195733673408",
         "upper": "0.6420904819526562220568546122931513898018513425559559084573123945112341",
@@ -4460,9 +4460,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_beta_minus_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_beta_minus_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.4079095180473437779431453877068486101981486574440440915426876521613805",
         "upper": "0.4129646073125766506500497703918420469740263243524713367119804733052738",
@@ -4490,9 +4490,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_beta_minus_upper",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_beta_minus_upper",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.4079095180473437779431453877068486101981486574440440915426876521613805",
         "upper": "0.4129646073125766506500497703918420469740263243524713367119804733052738",
@@ -4520,9 +4520,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_c_N_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_c_N_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "1.491443754271407271586004425773110864354313418182923639093480715704441",
         "upper": "1.618338906463396724130830886589748785579892915695190104115580161456740",
@@ -4550,9 +4550,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_c_D_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_c_D_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "1.071208350878075525607495211946704028289846127149806233457723237185516",
         "upper": "1.352599391789678196487709574943056033176905605633672970399475233715769",
@@ -4580,9 +4580,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_n_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_n_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
         "upper": "2.275313037918631023274364245108466841420744188799147417299983165317483",
@@ -4610,9 +4610,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_n_upper",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_n_upper",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "1.929231699497192470785368547170036140439349043458555769099148293041593",
         "upper": "2.275313037918631023274364245108466841420744188799147417299983165317483",
@@ -4640,9 +4640,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_d_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_d_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
         "upper": "5.926022727590614327970536036831803454394569352339044746445982665659079",
@@ -4670,9 +4670,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_d_upper",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_d_upper",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "3.828053098494237294127354430797981397768198371881473564548936538356777",
         "upper": "5.926022727590614327970536036831803454394569352339044746445982665659079",
@@ -4700,9 +4700,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_r_lower",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_r_lower",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.3255525312980995054650985323269947358560039005375504321739691989866067",
         "upper": "0.5943786513341793063477232938343204782637443030695982330575892434064608",
@@ -4730,9 +4730,9 @@
       "input_box_ref": "metadata.input_box"
     },
     {
-      "name": "si_tight_r_upper",
-      "location": "SI Note 1.5, displayed tighter enclosures immediately after Table S1",
-      "group": "si_tighter_display",
+      "name": "tight_r_upper",
+      "location": "Refined bounds on spectral quantities",
+      "group": "tight_enclosure",
       "interval": {
         "lower": "0.3255525312980995054650985323269947358560039005375504321739691989866067",
         "upper": "0.5943786513341793063477232938343204782637443030695982330575892434064608",
@@ -4761,7 +4761,7 @@
     },
     {
       "name": "alpha_sqrt_domain",
-      "location": "SI Note 1.2: alpha at reference beta+",
+      "location": "Alpha at reference beta+",
       "group": "support",
       "interval": {
         "lower": "0.5909573880074091998270637611646397771641580148598407375565598023853564",
@@ -4851,7 +4851,7 @@
     },
     {
       "name": "alpha_denominator_positive",
-      "location": "SI Note 1.8: guard exponent conversion",
+      "location": "Guard exponent conversion",
       "group": "support",
       "interval": {
         "lower": "1.017234002746600758818866353774912729089155936361403751801960495461496",
@@ -4881,7 +4881,7 @@
     },
     {
       "name": "zeta_N_log_positive",
-      "location": "SI Notes 1.1, 1.8, 3: logarithm/division domain",
+      "location": "Logarithm or division domain",
       "group": "support",
       "interval": {
         "lower": "0.6099999999999999999999999999999999999999999999999999999999999315468319",
@@ -4911,7 +4911,7 @@
     },
     {
       "name": "zeta_D_log_positive",
-      "location": "SI Notes 1.1, 1.8, 3: logarithm/division domain",
+      "location": "Logarithm or division domain",
       "group": "support",
       "interval": {
         "lower": "0.1399999999999999999999999999999999999999999999999999999999999906654770",
@@ -4941,7 +4941,7 @@
     },
     {
       "name": "length_log_positive",
-      "location": "SI Notes 1.1, 1.8, 3: logarithm/division domain",
+      "location": "Logarithm or division domain",
       "group": "support",
       "interval": {
         "lower": "100000",
@@ -4971,7 +4971,7 @@
     },
     {
       "name": "log_length_denominator_positive",
-      "location": "SI Notes 1.1, 1.8, 3: logarithm/division domain",
+      "location": "Logarithm or division domain",
       "group": "support",
       "interval": {
         "lower": "11.51292546497022842008995727342182103800550744314386488016663858503870",
@@ -5001,7 +5001,7 @@
     },
     {
       "name": "truncation_one_minus_q_positive",
-      "location": "SI Notes 1.1, 1.8, 3: logarithm/division domain",
+      "location": "Logarithm or division domain",
       "group": "support",
       "interval": {
         "lower": "0.2399999999999999999999999999999999999999999999999999999999999284353243",
@@ -5031,7 +5031,7 @@
     },
     {
       "name": "decoded_response_ratio",
-      "location": "Original final assert; SI Note 1.8: 0.62 exp(0.04)<2/3",
+      "location": "Decoding condition 0.62 exp(0.04)<2/3",
       "group": "support",
       "interval": {
         "lower": "-0.02136398666738596607729891675821672533522089547303320482161342155244035",
@@ -5061,7 +5061,7 @@
     },
     {
       "name": "Cq_dominates_4K_over_nu_N",
-      "location": "SI Note 1.6: Cq>=4K/nu_min",
+      "location": "Localization coefficient Cq>=4K/nu_min",
       "group": "support",
       "interval": {
         "lower": "6.315789473684210526315789473684210526315789473684210526315788687619122",
@@ -5091,7 +5091,7 @@
     },
     {
       "name": "Cq_dominates_Cv_N",
-      "location": "SI Note 1.6: Cq>=Cv",
+      "location": "Localization coefficient Cq>=Cv",
       "group": "support",
       "interval": {
         "lower": "0.8483311503517694869322094060412524170335644708637166607185680539468356",
@@ -5121,7 +5121,7 @@
     },
     {
       "name": "Cq_dominates_4K_over_nu_D",
-      "location": "SI Note 1.6: Cq>=4K/nu_min",
+      "location": "Localization coefficient Cq>=4K/nu_min",
       "group": "support",
       "interval": {
         "lower": "6.486486486486486486486486486486486486486486486486486486486485830547038",
@@ -5151,7 +5151,7 @@
     },
     {
       "name": "Cq_dominates_Cv_D",
-      "location": "SI Note 1.6: Cq>=Cv",
+      "location": "Localization coefficient Cq>=Cv",
       "group": "support",
       "interval": {
         "lower": "0.6773160899897829345494610649321421701343432722862841898132670999908602",

@@ -1,8 +1,8 @@
 """Exact conditional hitting-time identities for finite absorbing chains.
 
-The fixed two-group cases use reference gauges for algebraic verification.
-They do not implement the certified approximate adjoint construction. All
-calculations use Fraction; importing and calling this module performs no I/O.
+The finite-chain tests use exact rational arithmetic and reference gauges.
+Importing the module and running run_checks() require no data files.
+check() reads saved records. reproduce() reads inputs and writes results.
 """
 
 from collections import deque
@@ -52,8 +52,8 @@ def detector_distances(p, d):
 def conditional_time(p, d, h0):
     """Compare Rh*, B^-1 u and the exact success-conditioned Q* clock.
 
-    Here Q* is constructed from h*, not the approximate-adjoint sampling
-    kernel. The final transition to the detector counts as one step.
+    The exact adjoint h* defines Q*. The step count includes the final
+    transition to the detector.
     """
     n = len(d)
     if not n or len(p) != n or len(h0) != n or any(len(row) != n for row in p):
@@ -219,7 +219,7 @@ def run_checks():
             summary.update(cells=cells, gauge=gauge)
             fixed.append(summary)
     return dict(
-        scope="Exact finite-case conditional-time identities; reference gauges only, not certified h0 construction or asymptotic bounds.",
+        scope="Exact conditional detection times and diagonal scaling identities for finite chains with reference gauges.",
         simple_cases=[_case_summary(case[0], result) for case, result in zip(inputs, simple)],
         fixed_cases=fixed,
         checks=dict(simple_cases=len(simple), fixed_cases=len(fixed),
@@ -231,7 +231,7 @@ def run_checks():
 
 
 def input_definition():
-    """Exact inputs for the finite-chain checks, independent of manuscript labels."""
+    """Exact inputs for the finite-chain checks."""
     return {
         "data_id": "conditional_time_identities",
         "simple_cases": [
@@ -244,7 +244,7 @@ def input_definition():
             "survival":["77/80","9/10"],"donor_survival":["97/100","23/25"],
             "energy":[["49/50","1/50"],["1/100","99/100"]],
             "left_right_probability":"1/2","source_index_zero_based":0},
-        "scope":"Finite rational consistency checks, not an asymptotic proof or certified adjoint construction."}
+        "scope":"Four finite chains and twelve two-group cases with rational transition probabilities."}
 
 def reproduce(output_dir):
     from .paths import require_empty_output, read_json, data_path, require

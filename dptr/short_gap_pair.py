@@ -1,7 +1,7 @@
 """Exact two-profile short-gap certificate and explicit read-only verification.
 
-The physical Fraction block-elimination kernel is retained unchanged; task inputs
-are scientific definitions independent of project history and invocation paths.
+Solve the two-group system by rational block elimination, then check the
+physical residuals and interval enclosures independently.
 """
 from __future__ import annotations
 import hashlib
@@ -19,6 +19,9 @@ from .paths import PACKAGE_ROOT, require, read_json, sha256, require_empty_outpu
 MATERIALS = ((('0.6007','0.1493'),('0.0504','0.4494')),
              (('0.2992','0.0756'),('0.0245','0.2258')))
 PROFILES = {'A': [28,37], 'B': [32,33]}
+# Numerical regression values. Strict decisions use exact fractions.
+REFERENCE_P = {'A':'1.3816288805813343e-29', 'B':'1.4424167047101632e-29'}
+REFERENCE_ERROR = '0.0215250860132820'
 sha = sha256
 
 def fresh_directory(path):
@@ -108,7 +111,7 @@ def source_hashes(family=False):
     if family:
         from . import short_gap_family
         modules.append(Path(short_gap_family.__file__))
-    return {p.relative_to(PACKAGE_ROOT).as_posix():sha(p) for p in modules}
+    return {p.resolve().relative_to(PACKAGE_ROOT).as_posix():sha(p) for p in modules}
 
 def validate_sources(saved, family=False):
     require(saved == source_hashes(family), 'source hash mismatch')
@@ -118,7 +121,7 @@ def input_definition():
             'profiles_one_based':PROFILES,'source':[1,1], 'left_boundary':[0,0],'right_boundary':[1,1],
             'equation':'h_i=G_i(h_(i-1)+h_(i+1))/2; p=h_1[0]',
             'precision':{'exact':'fractions.Fraction','interval_dps':60,'log_width_limit':'1e-30'},
-            'scope':'fixed material point and two specified profiles; no full-box or query-order claim'}
+            'scope':'Two specified 64-layer profiles with fixed noncommuting material matrices.'}
 
 def validate_hashes(data_dir, required):
     manifest = read_json(data_dir/'output_hashes.json')
@@ -127,7 +130,7 @@ def validate_hashes(data_dir, required):
         require(sha(data_dir/name) == manifest[name], 'output hash mismatch: '+name)
 
 def provenance(data_dir, family=False):
-    return {'schema':'short-gap-provenance-v2','computation':'genuinely regenerated',
+    return {'schema':'short-gap-provenance-v2','computation':'interval block elimination' if family else 'exact rational and interval block elimination',
             'input_sha256':sha(data_dir/'input.json'),'source_hashes':source_hashes(family),
             'runtime':{'python':platform.python_version(),'mpmath':mp.__version__},
             'started_utc':datetime.now(timezone.utc).isoformat()}
@@ -165,11 +168,18 @@ def check(data_dir: Path) -> dict:
         with localcontext() as ctx:
             ctx.prec=17
             rounded=str(Decimal(p.numerator)/Decimal(p.denominator))
-        require(entry['display_17_digits']==rounded and entry['display_matches'] is True, 'display value mismatch')
+        require(entry['display_17_digits']==rounded and entry['display_matches'] is True
+                and entry['reference_17_digits']==REFERENCE_P[name]
+                and Decimal(rounded)==Decimal(REFERENCE_P[name]), 'display value mismatch')
     a,b=(unfrac(result['profiles'][x]['response_exact']) for x in ['A','B'])
     epsilon=(b-a)/(b+a)
     left=98*b.numerator*a.denominator; right=102*a.numerator*b.denominator
     require(comparison['epsilon_star_exact']==frac(epsilon), 'epsilon exact mismatch')
+    with localcontext() as ctx:
+        ctx.prec = 15
+        rounded_error = Decimal(epsilon.numerator) / Decimal(epsilon.denominator)
+    require(comparison['display_target_epsilon']==REFERENCE_ERROR
+            and rounded_error==Decimal(REFERENCE_ERROR), 'reference error mismatch')
     require(left>right and str(left)==comparison['integer_comparison']['left'] and str(right)==comparison['integer_comparison']['right'], 'integer strict comparison failed')
     require(str(left-right)==comparison['integer_comparison']['positive_integer_margin'], 'integer margin mismatch')
     require(comparison['integer_comparison']['passed'] is True and comparison['epsilon_star_gt_002'] is True and epsilon>F(1,50), 'strict separation status mismatch')
@@ -193,7 +203,6 @@ def reproduce(output_dir: Path) -> dict:
     dump(output_dir/'provenance.json',provenance(output_dir))
     started=time.perf_counter()
     output={'input_sha256':sha(output_dir/'input.json'),'profiles':{}}
-    targets={'A':'1.3816288805813343e-29','B':'1.4424167047101632e-29'}
     for name,pair in PROFILES.items():
         t=time.perf_counter()
         h,dets,residual=exact_solution(64,[x-1 for x in pair]); p=h[1][0]
@@ -204,7 +213,7 @@ def reproduce(output_dir: Path) -> dict:
             rounded=str(Decimal(p.numerator)/Decimal(p.denominator))
         output['profiles'][name]={'layers_one_based':pair,'layers_zero_based':[x-1 for x in pair],
             'response_exact':frac(p),'verified_display_bounds':bounds(p),'display_17_digits':rounded,
-            'manuscript_display_target':targets[name],'display_matches':Decimal(rounded)==Decimal(targets[name]),
+            'reference_17_digits':REFERENCE_P[name],'display_matches':Decimal(rounded)==Decimal(REFERENCE_P[name]),
             'response_interval':iv,'log_response_interval':log,'all_128_original_residuals_exact_zero':not any(residual),
             'full_solution_exact':[[frac(v) for v in row] for row in h],
             'positive_reduced_determinants':len(dets),'seconds':time.perf_counter()-t}
@@ -214,7 +223,7 @@ def reproduce(output_dir: Path) -> dict:
     comparisons={'epsilon_star_exact':frac(eps),'epsilon_star_display_bounds':bounds(eps),
        'integer_comparison':{'relation':'98 p_B > 102 p_A','left':str(left),'right':str(right),
           'positive_integer_margin':str(left-right),'passed':left>right},
-       'epsilon_star_gt_002':eps>F(1,50),'display_target_epsilon':'0.0215250860132820'}
+       'epsilon_star_gt_002':eps>F(1,50),'display_target_epsilon':REFERENCE_ERROR}
     require(left>right and eps>F(1,50), 'strict two-profile separation failed')
     output['seconds_total']=time.perf_counter()-started
     dump(output_dir/'short_gap_pair.json',output)

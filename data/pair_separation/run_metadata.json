@@ -1,0 +1,51 @@
+{
+  "project": "Transport Response and Material Information",
+  "short_name": "DPTR",
+  "version": "3.1.0",
+  "task": "pair-separation",
+  "completed_utc": "2026-12-18T03:39:29.242372+00:00",
+  "status": "completed",
+  "python": "3.13.9",
+  "mpmath": "1.3.0",
+  "seconds": 0.3534755000146106,
+  "source_sha256": {
+    "dptr/__init__.py": "9af15388fe4a6f6ae5cd004ba7e189971ff65dff6733c62303e9446a1350aa9f",
+    "dptr/__main__.py": "f810ec3ff10b68a3ca081bcb827845ff593836799f158aa6849402fbe704094f",
+    "dptr/algebra.py": "e54a39be9eea3b618c65bfdaca490d75cb6f4850af73c3edda0edadf5a599976",
+    "dptr/bounds.py": "861890093347c16dd5de68111426a611af890b6fa10afe63194cf3b4d301440f",
+    "dptr/center.py": "3842d275bb43460aad84662ca51d1443def4efc9702dcb0fc895819c25ce1080",
+    "dptr/controls.py": "76329de2331bd662888a34bf596f058f89d88e1aa9e6073fd9a9f9571976f6e9",
+    "dptr/figures.py": "95d759f1429a414415b1afab5063ae8fc4f0708f6d46af70084f4885f15f47ea",
+    "dptr/material.py": "3afb33e5470df61de26240f10ad9bdd79cb33e40b560cede053eafa16fbfbfd5",
+    "dptr/material_box.py": "7cda8d62d91627dd9d5eea52e4ed37aebc1648c8ea0307ce2193ba3b4245937f",
+    "dptr/paired_layouts.py": "e3de460204b4495f9afb5871de029f60428ea9a2f0b5e5d3629dbc2188c222f6",
+    "dptr/paths.py": "b3497ab323a05a000b14e4357a7bb3f5b7a10944b7d097462243668c8277500f",
+    "dptr/precision.py": "c9d9c4b762fb2f9b5999f320589a2fc6cb5f5b652acdfd26168c8875c2c22144",
+    "dptr/response.py": "c7a448749ee5a22904356762be07d17fdb4ec0fafc33af704fbecb87db6b9d81",
+    "dptr/runtime.py": "55ade1cc15d65ffd0b2c9193928d1f5920cb641594f5b779f9109ef47226ee0c",
+    "dptr/separation.py": "491a8ccf9c763dff4fd99e481ffc37b378d42e80a145bf5d717dc92cca37a302",
+    "dptr/short_gap_family.py": "84638377b989a12894ae4e046a79a1e8f2ead9a9f29433206a8f8ac249068efe",
+    "dptr/short_gap_pair.py": "408c3cacd81472ddc0bba609fdb3faeaecabc2b97edbcd13dc1076bfaa021f0c",
+    "dptr/validation.py": "183696bf6f3cf15fa0cb82ad5226e5aca24506638ed94335db6c288d54b0734f"
+  },
+  "inputs_sha256": {
+    "data/pair_separation/input.json": "7042bc914ff59f4fa4f73172ee0c2d0ea70f80da080027c1f2d7d92b5c2c3d70",
+    "data/material_box/input.json": "a819b079dd3720977c1b68dd501ba93a4af6e1fbd345796666d8e4835e82ae06",
+    "data/material_box/thresholds.json": "72ec0234120f9e63ac5b6bb1ddfe401edfb7744e816eedeaac12e49ba41c7eec"
+  },
+  "outputs_sha256": {
+    "separation.json": "bcd52c99e3f6624d36cfd1ba76f7d233abcf4f4c801cda13f39362e4aee55b34"
+  },
+  "validation": {
+    "passed": true,
+    "minimum_gap": 34,
+    "minimum_candidates": 4,
+    "minimum_layers_at_minimum_gap": 176,
+    "tolerance": [
+      "0.01",
+      "0.02"
+    ],
+    "uniform_cross_group_separation": true
+  },
+  "calculation_type": "fresh numerical or exact calculation"
+}

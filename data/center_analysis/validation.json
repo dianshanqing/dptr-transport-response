@@ -9,13 +9,13 @@
       "center_error_vs_direct_formula": "all intersect",
       "reference_public_error": {
         "intervals_intersect": true,
-        "old_bounds_contain_new_interval": true,
+        "reference_bounds_contain_interval": true,
         "reference_midpoint_rule_reproduced": true,
-        "old_display": "0",
-        "new_endpoint_certified_display": "0",
+        "reference_display": "0",
+        "endpoint_certified_display": "0",
         "common_significant_digits": 32,
         "exact_32_digit_agreement": true,
-        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+        "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"
       },
       "source_width_budget_retained": true
     },
@@ -28,13 +28,13 @@
       "center_error_vs_direct_formula": "all intersect",
       "reference_public_error": {
         "intervals_intersect": true,
-        "old_bounds_contain_new_interval": true,
+        "reference_bounds_contain_interval": true,
         "reference_midpoint_rule_reproduced": true,
-        "old_display": "0.000042436219829828577409881262697234",
-        "new_endpoint_certified_display": "0.000042436219829828577409881262697235",
+        "reference_display": "0.000042436219829828577409881262697234",
+        "endpoint_certified_display": "0.000042436219829828577409881262697235",
         "common_significant_digits": 31,
         "exact_32_digit_agreement": false,
-        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+        "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"
       },
       "source_width_budget_retained": true
     },
@@ -47,13 +47,13 @@
       "center_error_vs_direct_formula": "all intersect",
       "reference_public_error": {
         "intervals_intersect": true,
-        "old_bounds_contain_new_interval": true,
+        "reference_bounds_contain_interval": true,
         "reference_midpoint_rule_reproduced": true,
-        "old_display": "0.00010444415837110949415705829039198",
-        "new_endpoint_certified_display": "0.00010444415837110949415705829039197",
+        "reference_display": "0.00010444415837110949415705829039198",
+        "endpoint_certified_display": "0.00010444415837110949415705829039197",
         "common_significant_digits": 31,
         "exact_32_digit_agreement": false,
-        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+        "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"
       },
       "source_width_budget_retained": true
     },
@@ -66,13 +66,13 @@
       "center_error_vs_direct_formula": "all intersect",
       "reference_public_error": {
         "intervals_intersect": true,
-        "old_bounds_contain_new_interval": true,
+        "reference_bounds_contain_interval": true,
         "reference_midpoint_rule_reproduced": true,
-        "old_display": "0.00019390133258132259467313914829864",
-        "new_endpoint_certified_display": "0.00019390133258132259467313914829863",
+        "reference_display": "0.00019390133258132259467313914829864",
+        "endpoint_certified_display": "0.00019390133258132259467313914829863",
         "common_significant_digits": 31,
         "exact_32_digit_agreement": false,
-        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+        "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"
       },
       "source_width_budget_retained": true
     },
@@ -85,13 +85,13 @@
       "center_error_vs_direct_formula": "all intersect",
       "reference_public_error": {
         "intervals_intersect": true,
-        "old_bounds_contain_new_interval": true,
+        "reference_bounds_contain_interval": true,
         "reference_midpoint_rule_reproduced": true,
-        "old_display": "0.00031080215092586590913109173389744",
-        "new_endpoint_certified_display": "0.00031080215092586590913109173389743",
+        "reference_display": "0.00031080215092586590913109173389744",
+        "endpoint_certified_display": "0.00031080215092586590913109173389743",
         "common_significant_digits": 31,
         "exact_32_digit_agreement": false,
-        "interpretation": "old display rounds the outward-bound midpoint; new display requires both exact endpoints to round identically"
+        "interpretation": "reference display rounds the outward-bound midpoint; certified display requires both exact endpoints to round identically"
       },
       "source_width_budget_retained": true
     }

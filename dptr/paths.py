@@ -22,12 +22,12 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def prepare_output(path):
-    """Create a new output directory without touching frozen package contents."""
+    """Create a new output directory separate from the distributed files."""
     path=Path(path).expanduser().resolve()
     if path.is_relative_to(PACKAGE_ROOT):
         relative=path.relative_to(PACKAGE_ROOT)
         if not relative.parts or relative.parts[0] not in ('outputs', 'reruns'):
-            raise ValueError('output must be outside the frozen package or under outputs/ or reruns/')
+            raise ValueError('choose outputs/, reruns/ or a directory outside the package')
     if path.exists():
         raise FileExistsError('refusing to overwrite an existing output: '+str(path))
     path.mkdir(parents=True,exist_ok=False)
@@ -39,6 +39,6 @@ def require_empty_output(path):
     require(path.is_dir(), 'output directory must already exist')
     if path.is_relative_to(PACKAGE_ROOT):
         rel=path.relative_to(PACKAGE_ROOT)
-        require(bool(rel.parts) and rel.parts[0] in ('outputs','reruns'), 'output cannot be inside frozen package files')
+        require(bool(rel.parts) and rel.parts[0] in ('outputs','reruns'), 'choose outputs/, reruns/ or a directory outside the package')
     require(not any(path.iterdir()), 'output directory must be empty')
     return path
